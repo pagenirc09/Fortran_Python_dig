@@ -1,0 +1,205 @@
+{
+  "stored_shape": [
+    1285,
+    797,
+    797
+  ],
+  "roi": [
+    300,
+    1150,
+    300,
+    470,
+    300,
+    470
+  ],
+  "plane_y": 380,
+  "marker_bytes": 4,
+  "endian": "<",
+  "field_centering": "yee_backward",
+  "moment_kind": "number_flux",
+  "moment_center_axes": [
+    [],
+    [],
+    []
+  ],
+  "normalization_confirmed": false,
+  "E_scale": 1.0,
+  "B_scale": 1.0,
+  "J_scale": 1.0,
+  "density_scale": 1.0,
+  "flux_scale": 1.0,
+  "rho_scale": 1.0,
+  "density_floor": 1e-08,
+  "dx": 0.1,
+  "field_energy_factor": 1.0,
+  "B_floor": 1e-06,
+  "current_percentile": 98,
+  "current_threshold": 29.643891,
+  "reversal_cells": 3,
+  "reversal_cosine": -0.3,
+  "min_sheet_cells": 5,
+  "render_stride": 2,
+  "energy_range": [
+    0.001,
+    1000
+  ],
+  "energy_bins": 100,
+  "tail_threshold": 20.0,
+  "work_tolerance": 0.1,
+  "snapshots": [
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "001",
+      "time": 100.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "002",
+      "time": 200.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "003",
+      "time": 300.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "004",
+      "time": 400.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "005",
+      "time": 500.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "006",
+      "time": 600.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": [
+        500,
+        550,
+        600
+      ]
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "007",
+      "time": 700.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "008",
+      "time": 800.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "009",
+      "time": 900.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": []
+    },
+    {
+      "run": "gamma15",
+      "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+      "suffix": "010",
+      "time": 1000.0,
+      "gamma0": 15.0,
+      "nstep": null,
+      "particles": [],
+      "tracks": [],
+      "particle_population": "unspecified",
+      "peaks": [
+        800,
+        900,
+        960,
+        1020
+      ]
+    }
+  ],
+  "skin_depth_cells": 10,
+  "length_time_convention": "skin_depth_plasma_period",
+  "dt_omega": null,
+  "verified": {
+    "binary_layout": false,
+    "coordinate_mapping": false,
+    "field_space_time_centering": false,
+    "moments_and_weights": false,
+    "field_current_charge_scales": false,
+    "time_and_length_units": false,
+    "injector_and_boundary_exclusion": false,
+    "maxwell_current_and_time_alignment": false
+  },
+  "spectrum_frame": "lab",
+  "max_track_dt": null,
+  "candidate_x_min": null,
+  "exclude_axis_radius_cells": 0,
+  "jet_axis_raw_yz": [
+    380,
+    380
+  ],
+  "composition": "pair",
+  "verification_notes": "",
+  "max_budget_dt": null,
+  "_exploratory": true
+}

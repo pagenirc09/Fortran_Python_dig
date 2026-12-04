@@ -1,0 +1,60 @@
+{
+  "run": "gamma15",
+  "suffix": "010",
+  "region": "fixed",
+  "front": 1100,
+  "roi": [
+    1000,
+    1150,
+    231,
+    531,
+    231,
+    531
+  ],
+  "field_centering": "yee_backward",
+  "coordinate_mapping_verified": false,
+  "vector_stride_cells": 12,
+  "vector_definition": "total centered B, in-plane components, length proportional to magnitude, no clipping/normalization; per-plane reference unless user supplies common reference",
+  "skipped_yz_x_outside_roi": [],
+  "cuts": [
+    {
+      "plane": "xz",
+      "index": 381,
+      "tag": "xz",
+      "components": [
+        "Bx",
+        "Bz"
+      ],
+      "reference_B": 0.40070671439170835,
+      "reference_length_cells": 8.64,
+      "coordinate_mode": "global_stored",
+      "pvi_interior": true
+    },
+    {
+      "plane": "yz",
+      "index": 1070,
+      "tag": "yz",
+      "components": [
+        "By",
+        "Bz"
+      ],
+      "reference_B": 0.9970937609672549,
+      "reference_length_cells": 8.64,
+      "coordinate_mode": "global_stored",
+      "pvi_interior": true
+    },
+    {
+      "plane": "yz",
+      "index": 1000,
+      "tag": "yz_x1000",
+      "components": [
+        "By",
+        "Bz"
+      ],
+      "reference_B": 0.2899609714746475,
+      "reference_length_cells": 8.64,
+      "coordinate_mode": "global_stored",
+      "pvi_interior": false
+    }
+  ]
+}

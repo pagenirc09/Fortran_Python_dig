@@ -1,0 +1,33 @@
+test_candidate (__main__.Tests.test_candidate) ... ok
+test_condition (__main__.Tests.test_condition) ... ok
+test_end_to_end (__main__.Tests.test_end_to_end) ... Processing synthetic 001 front=12 regions=['fixed', 'adaptive'] outer=[6, 16, 2, 18, 2, 18]
+Processing synthetic 002 front=20 regions=['fixed', 'adaptive'] outer=[12, 24, 2, 18, 2, 18]
+Complete /tmp/tmp4nlpamow/out
+ok
+test_flatness_and_pvi (__main__.Tests.test_flatness_and_pvi) ... ok
+test_line_integral (__main__.Tests.test_line_integral) ... ok
+test_mode (__main__.Tests.test_mode) ... ok
+test_parseval (__main__.Tests.test_parseval) ... ok
+test_reader_and_sign (__main__.Tests.test_reader_and_sign) ... ok
+test_roi (__main__.Tests.test_roi) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 15.780s
+
+OK
+test_maps (__main__.VectorTests.test_maps) ... 010 fixed: requested YZ cuts outside ROI skipped: [120]
+ok
+test_projection (__main__.VectorTests.test_projection) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 5.430s
+
+OK
+test_existing_geometry (__main__.ReplotTests.test_existing_geometry) ... Plotting ('synthetic', '001') outer=[10, 26, 2, 18, 2, 18]
+Complete /tmp/tmp806i2q8k/replots
+ok
+
+----------------------------------------------------------------------
+Ran 1 test in 5.380s
+
+OK
