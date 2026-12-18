@@ -1,0 +1,234 @@
+{
+  "case": "ei15",
+  "case_metadata": {
+    "folder": "/scratch/09804/ramchandra58088/3DdataraUr",
+    "composition": "electron-ion",
+    "gamma0": 15
+  },
+  "folder": "/scratch/09804/ramchandra58088/3DdataraUr",
+  "exploratory": true,
+  "frozen": null,
+  "particle_statistics_requested": false,
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "dx_skin": 0.1,
+    "density_floor": 1e-08,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "code units"
+    },
+    "cases": {
+      "pair15": {
+        "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+        "composition": "pair",
+        "gamma0": 15
+      },
+      "pair10": {
+        "folder": "/scratch/09804/ramchandra58088/3DdatapaTr",
+        "composition": "pair",
+        "gamma0": 10
+      },
+      "ei15": {
+        "folder": "/scratch/09804/ramchandra58088/3DdataraUr",
+        "composition": "electron-ion",
+        "gamma0": 15
+      },
+      "ei10": {
+        "folder": "/scratch/09804/ramchandra58088/3DdataraVr",
+        "composition": "electron-ion",
+        "gamma0": 10
+      }
+    },
+    "snapshots": [
+      {
+        "suffix": "006",
+        "time": 600,
+        "nstep": null
+      },
+      {
+        "suffix": "007",
+        "time": 700,
+        "nstep": null
+      },
+      {
+        "suffix": "008",
+        "time": 800,
+        "nstep": null
+      },
+      {
+        "suffix": "009",
+        "time": 900,
+        "nstep": null
+      },
+      {
+        "suffix": "010",
+        "time": 1000,
+        "nstep": null
+      }
+    ],
+    "dt_omega": null,
+    "verified": {
+      "binary_layout": false,
+      "coordinate_mapping": false,
+      "field_space_time_centering": false,
+      "moments_and_weights": false,
+      "field_current_charge_scales": false,
+      "time_and_length_units": false
+    },
+    "verification_notes": "",
+    "probes": [
+      {
+        "name": "fixed_core_x350",
+        "mode": "fixed",
+        "position": [
+          350,
+          380,
+          380
+        ]
+      },
+      {
+        "name": "fixed_core_x700",
+        "mode": "fixed",
+        "position": [
+          700,
+          380,
+          380
+        ]
+      },
+      {
+        "name": "fixed_shear_x700",
+        "mode": "fixed",
+        "position": [
+          700,
+          470,
+          380
+        ]
+      },
+      {
+        "name": "nominal_head_minus50",
+        "mode": "positions",
+        "positions": {
+          "001": [
+            150,
+            380,
+            380
+          ],
+          "002": [
+            250,
+            380,
+            380
+          ],
+          "003": [
+            350,
+            380,
+            380
+          ],
+          "004": [
+            450,
+            380,
+            380
+          ],
+          "005": [
+            550,
+            380,
+            380
+          ],
+          "006": [
+            650,
+            380,
+            380
+          ],
+          "007": [
+            750,
+            380,
+            380
+          ],
+          "008": [
+            850,
+            380,
+            380
+          ],
+          "009": [
+            950,
+            380,
+            380
+          ],
+          "010": [
+            1050,
+            380,
+            380
+          ]
+        }
+      }
+    ],
+    "frozen_scan": {
+      "start": [
+        800,
+        200,
+        380
+      ],
+      "end": [
+        800,
+        560,
+        380
+      ],
+      "samples": 361
+    },
+    "particle_sampling": {
+      "particle_to_raw_index_offset": null,
+      "velocity_to_c": 1.0,
+      "radius_cells": 10.0,
+      "minimum_count": 20,
+      "chunk_size": 250000,
+      "verified": false
+    },
+    "raw_moment_suffixes": [
+      "006",
+      "007",
+      "008",
+      "009"
+    ]
+  },
+  "interpolation": "spatial only; native saved times; no temporal interpolation",
+  "frame": "PIC simulation frame; no spacecraft Lorentz transform",
+  "velocity": "particle-number-weighted bulk velocity; not mean individual particle speed"
+}
