@@ -1,0 +1,363 @@
+{
+  "source_v4": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+  "input": "/scratch/09804/ramchandra58088/3DdatapaSr",
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "nst": [
+    10
+  ],
+  "planes": {
+    "xz:380": {
+      "10": {
+        "index": 380,
+        "horizontal": [
+          100,
+          1119
+        ],
+        "vertical": [
+          256,
+          505
+        ],
+        "local_limits": {
+          "Bx": [
+            -0.36107194423675537,
+            0.36107194423675537
+          ],
+          "By": [
+            -3.5180516242980957,
+            3.5180516242980957
+          ],
+          "Bz": [
+            -3.145418405532837,
+            3.145418405532837
+          ],
+          "Bmag": [
+            5.438486550701782e-05,
+            3.5421178340911865
+          ],
+          "Ex": [
+            -1.0262993574142456,
+            1.0262993574142456
+          ],
+          "Ey": [
+            -3.086013078689575,
+            3.086013078689575
+          ],
+          "Ez": [
+            -3.4106273651123047,
+            3.4106273651123047
+          ],
+          "Emag": [
+            7.51064217183739e-05,
+            3.459083318710327
+          ],
+          "ne": [
+            0.0,
+            162.9765167236328
+          ],
+          "np": [
+            0.0,
+            179.31536865234375
+          ],
+          "ntot": [
+            0.00422738678753376,
+            266.5220947265625
+          ],
+          "nj": [
+            0.0,
+            163.6278533935547
+          ],
+          "Jx": [
+            -122.19520568847656,
+            122.19520568847656
+          ],
+          "Jy": [
+            -15.85683536529541,
+            15.85683536529541
+          ],
+          "Jz": [
+            -18.66058349609375,
+            18.66058349609375
+          ],
+          "Jmag": [
+            0.0007103513344191015,
+            122.34365844726562
+          ]
+        },
+        "warnings": [
+          "lecs3D: 785/170987 samples with inferred |F|/n >= c; check weights/scales",
+          "lecj3D: 4786/207236 samples with inferred |F|/n >= c; check weights/scales",
+          "ions3D: 3743/206263 samples with inferred |F|/n >= c; check weights/scales",
+          "ionj3D: 15637/221146 samples with inferred |F|/n >= c; check weights/scales"
+        ]
+      }
+    },
+    "yz:peak": {
+      "10": {
+        "index": 1071,
+        "horizontal": [
+          280,
+          479
+        ],
+        "vertical": [
+          280,
+          479
+        ],
+        "local_limits": {
+          "Bx": [
+            -0.11981150507926941,
+            0.11981150507926941
+          ],
+          "By": [
+            -1.6791738271713257,
+            1.6791738271713257
+          ],
+          "Bz": [
+            -1.550487756729126,
+            1.550487756729126
+          ],
+          "Bmag": [
+            0.0003413874073885381,
+            1.73878014087677
+          ],
+          "Ex": [
+            -0.4684303104877472,
+            0.4684303104877472
+          ],
+          "Ey": [
+            -1.122624158859253,
+            1.122624158859253
+          ],
+          "Ez": [
+            -1.2420687675476074,
+            1.2420687675476074
+          ],
+          "Emag": [
+            0.0039036378730088472,
+            1.2663589715957642
+          ],
+          "ne": [
+            1.1739718914031982,
+            218.77171325683594
+          ],
+          "np": [
+            0.7795509099960327,
+            194.28236389160156
+          ],
+          "ntot": [
+            4.087586402893066,
+            262.2781066894531
+          ],
+          "nj": [
+            0.0,
+            217.26014709472656
+          ],
+          "Jx": [
+            -202.0888671875,
+            202.0888671875
+          ],
+          "Jy": [
+            -17.655376434326172,
+            17.655376434326172
+          ],
+          "Jz": [
+            -15.313370704650879,
+            15.313370704650879
+          ],
+          "Jmag": [
+            0.006548607721924782,
+            202.12152099609375
+          ]
+        },
+        "warnings": [
+          "lecj3D: 2339/31289 samples with inferred |F|/n >= c; check weights/scales",
+          "ionj3D: 1999/31220 samples with inferred |F|/n >= c; check weights/scales"
+        ]
+      }
+    }
+  },
+  "volume": {
+    "10": {
+      "peak_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "bounds_inclusive": [
+        [
+          1021,
+          1121
+        ],
+        [
+          341,
+          441
+        ],
+        [
+          259,
+          359
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          1.0627552910591476e-05,
+          1.73878014087677
+        ],
+        "Jx": [
+          -217.92274475097656,
+          217.92274475097656
+        ],
+        "ne": [
+          0.9095706939697266,
+          233.36532592773438
+        ]
+      }
+    }
+  },
+  "style_sources": [
+    "dByBxz18fMXr.f",
+    "dBtByz18MF.f",
+    "vJxBl18LLaN.f"
+  ],
+  "renderer": "Matplotlib 14-band NCAR RGB tables; full-volume ray casting (no slices)",
+  "indexing": "zero-based stored grid; Fortran index 381 corresponds to stored 380",
+  "settings": {
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "out": "/scratch/09804/ramchandra58088/paSr_V5_test_010",
+    "nst": [
+      10
+    ],
+    "plane": null,
+    "window": "legacy",
+    "yz_center": [
+      380,
+      380
+    ],
+    "yz_peak_center": false,
+    "config": null,
+    "fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "heat_stride": null,
+    "no_vectors": false,
+    "arrow_step": 0,
+    "scale": "snapshot",
+    "only_2d": false,
+    "only_3d": false,
+    "volume_resolution": 1100,
+    "volume_step": 1.0,
+    "opacity": 0.13,
+    "opacity_floor": 0.06,
+    "opacity_power": 1.6,
+    "elevation": 25.0,
+    "azimuth": -60.0,
+    "export_vtk": false,
+    "copy_profiles": false
+  },
+  "calibration": "V4 moment scaling and charge convention are provisional; current not validated against original writer."
+}
