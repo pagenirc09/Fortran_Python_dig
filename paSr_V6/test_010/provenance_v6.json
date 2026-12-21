@@ -1,0 +1,208 @@
+{
+  "source": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "nst": [
+    10
+  ],
+  "settings": {
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "out": "/scratch/09804/ramchandra58088/paSr_V6_test_010",
+    "nst": [
+      10
+    ],
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "profile_dpi": 600,
+    "renderer": "software",
+    "vtk_image_size": 4200,
+    "volume_resolution": 1400,
+    "volume_step": 0.7,
+    "opacity": 0.48,
+    "opacity_floor": 0.075,
+    "opacity_power": 1.15,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "glyph_stride": 12,
+    "glyph_scale": 0.84,
+    "line_seeds": 5,
+    "line_step": 0.5,
+    "line_length": 180.0,
+    "line_min_fraction": 0.015,
+    "no_fieldlines": false,
+    "no_vtk_export": false,
+    "include_EJ_vectors": false,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": true,
+    "only_3d": false,
+    "profiles_only": false
+  },
+  "normalization": "Native V4 collocated B validated against stored Bmag; J is provisional.",
+  "volume": "Continuous color direct volume integration of the complete cube; opacity is visualization, not a physical threshold. Backend: software",
+  "vectors": "Native Cartesian B vectors. Glyph length linear in |B|, color in |B|; sampled on regular native grid.",
+  "fieldlines": "Trilinear interpolation, bidirectional RK4 spatial field-line tracing; not particle trajectories.",
+  "profiles": "Individual native spatial V4 CSV columns; global or snapshot limits; time series are fixed probes or moving peak explicitly distinguished.",
+  "snapshots": {
+    "10": {
+      "Bpeak_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "head_x": 1098,
+      "native_bounds_inclusive": [
+        [
+          1021,
+          1121
+        ],
+        [
+          341,
+          441
+        ],
+        [
+          259,
+          359
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          1.0627552910591476e-05,
+          1.73878014087677
+        ],
+        "Jx": [
+          -217.92274475097656,
+          217.92274475097656
+        ],
+        "ne": [
+          0.9095706939697266,
+          233.36532592773438
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          1.0627552910591476e-05,
+          1.73878014087677
+        ],
+        "Jx": [
+          -217.92274475097656,
+          217.92274475097656
+        ],
+        "ne": [
+          0.9095706939697266,
+          233.36532592773438
+        ]
+      },
+      "glyph_count": 512,
+      "fieldline_count": 96
+    }
+  },
+  "individual_1D_figures": 128
+}
