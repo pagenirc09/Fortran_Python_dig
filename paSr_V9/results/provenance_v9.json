@@ -1,0 +1,1378 @@
+{
+  "source": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "nst": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "settings": {
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "out": "/scratch/09804/ramchandra58088/paSr_V9_results",
+    "nst": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "x_range": null,
+    "x_window": null,
+    "original_boxes": false,
+    "y_range": [
+      231,
+      531
+    ],
+    "z_range": [
+      231,
+      531
+    ],
+    "formats": [
+      "png"
+    ],
+    "dpi": 900,
+    "profile_dpi": 600,
+    "renderer": "software",
+    "vtk_image_size": 6000,
+    "volume_resolution": 2400,
+    "volume_step": 0.7,
+    "opacity": 0.48,
+    "opacity_floor": 0.075,
+    "opacity_power": 1.15,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "glyph_stride": 18,
+    "glyph_scale": 0.84,
+    "line_seeds": 4,
+    "line_step": 0.5,
+    "line_length": 300.0,
+    "line_min_fraction": 0.015,
+    "no_fieldlines": false,
+    "no_vtk_export": true,
+    "include_EJ_vectors": false,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": false,
+    "only_3d": true,
+    "profiles_only": false
+  },
+  "normalization": "Native collocated B and E, V4 overlap validation; J is provisional.",
+  "volume": "Direct integration of the complete native volume with Fortran/NCAR 14-band RGB tables; opacity and ray compositing blend colors for display, not physical thresholds. Backend: software",
+  "vectors": "Native Cartesian B and E vectors. Glyph length and color scale linearly with the magnitude of their own field; sampled on regular native grid.",
+  "fieldlines": "Trilinear interpolation, bidirectional RK4 spatial field-line tracing; not particle trajectories.",
+  "profiles": "Individual native spatial V4 CSV columns; global or snapshot limits; time series are fixed probes or moving peak explicitly distinguished.",
+  "snapshots": {
+    "1": {
+      "Bpeak_xyz": [
+        102,
+        483,
+        327
+      ],
+      "head_x": 200,
+      "native_bounds_inclusive": [
+        [
+          100,
+          200
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.3584994980628835e-06,
+          0.9920029044151306
+        ],
+        "Jx": [
+          -6.332699775695801,
+          6.332699775695801
+        ],
+        "ne": [
+          0.8773864507675171,
+          36.850772857666016
+        ],
+        "Ex": [
+          -2.6094493865966797,
+          2.6094493865966797
+        ],
+        "Ey": [
+          -0.845736026763916,
+          0.845736026763916
+        ],
+        "Ez": [
+          -0.8428635597229004,
+          0.8428635597229004
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          2.6221816539764404
+        ]
+      },
+      "glyph_count": 1734,
+      "electric_glyph_count": 1734,
+      "fieldline_count": 59,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 0.9920029044151306,
+        "Bmag_max_xyz": [
+          100,
+          458,
+          458
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 2.6221816539764404,
+        "Emag_max_xyz": [
+          100,
+          482,
+          382
+        ]
+      },
+      "native_shape_xyz": [
+        101,
+        301,
+        301
+      ]
+    },
+    "2": {
+      "Bpeak_xyz": [
+        245,
+        302,
+        327
+      ],
+      "head_x": 300,
+      "native_bounds_inclusive": [
+        [
+          100,
+          300
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.3145968245662516e-06,
+          4.004631996154785
+        ],
+        "Jx": [
+          -27.119733810424805,
+          27.119733810424805
+        ],
+        "ne": [
+          0.1723388284444809,
+          46.287750244140625
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -1.0982935428619385,
+          1.0982935428619385
+        ],
+        "Ez": [
+          -1.0830731391906738,
+          1.0830731391906738
+        ],
+        "Emag": [
+          7.241392722789897e-06,
+          3.6561882495880127
+        ]
+      },
+      "glyph_count": 3179,
+      "electric_glyph_count": 3179,
+      "fieldline_count": 4,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 4.004631996154785,
+        "Bmag_max_xyz": [
+          100,
+          458,
+          458
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 3.6561882495880127,
+        "Emag_max_xyz": [
+          100,
+          388,
+          482
+        ]
+      },
+      "native_shape_xyz": [
+        201,
+        301,
+        301
+      ]
+    },
+    "3": {
+      "Bpeak_xyz": [
+        333,
+        321,
+        328
+      ],
+      "head_x": 399,
+      "native_bounds_inclusive": [
+        [
+          200,
+          400
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          4.1076441448240075e-06,
+          0.739601194858551
+        ],
+        "Jx": [
+          -146.0957489013672,
+          146.0957489013672
+        ],
+        "ne": [
+          0.5823184251785278,
+          156.04356384277344
+        ],
+        "Ex": [
+          -0.6226440668106079,
+          0.6226440668106079
+        ],
+        "Ey": [
+          -0.7418310642242432,
+          0.7418310642242432
+        ],
+        "Ez": [
+          -0.7188413739204407,
+          0.7188413739204407
+        ],
+        "Emag": [
+          8.35729133541463e-06,
+          0.9167088866233826
+        ]
+      },
+      "glyph_count": 3179,
+      "electric_glyph_count": 3179,
+      "fieldline_count": 42,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 0.739601194858551,
+        "Bmag_max_xyz": [
+          333,
+          321,
+          328
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 0.9167088866233826,
+        "Emag_max_xyz": [
+          288,
+          329,
+          443
+        ]
+      },
+      "native_shape_xyz": [
+        201,
+        301,
+        301
+      ]
+    },
+    "4": {
+      "Bpeak_xyz": [
+        428,
+        450,
+        382
+      ],
+      "head_x": 499,
+      "native_bounds_inclusive": [
+        [
+          300,
+          500
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          5.4222978178586345e-06,
+          2.017085313796997
+        ],
+        "Jx": [
+          -266.8165588378906,
+          266.8165588378906
+        ],
+        "ne": [
+          0.020629845559597015,
+          309.3984680175781
+        ],
+        "Ex": [
+          -0.822399914264679,
+          0.822399914264679
+        ],
+        "Ey": [
+          -1.7630350589752197,
+          1.7630350589752197
+        ],
+        "Ez": [
+          -1.7623608112335205,
+          1.7623608112335205
+        ],
+        "Emag": [
+          9.265888365916908e-06,
+          1.898085117340088
+        ]
+      },
+      "glyph_count": 3179,
+      "electric_glyph_count": 3179,
+      "fieldline_count": 84,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 2.017085313796997,
+        "Bmag_max_xyz": [
+          332,
+          385,
+          386
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 1.898085117340088,
+        "Emag_max_xyz": [
+          332,
+          385,
+          386
+        ]
+      },
+      "native_shape_xyz": [
+        201,
+        301,
+        301
+      ]
+    },
+    "5": {
+      "Bpeak_xyz": [
+        517,
+        387,
+        393
+      ],
+      "head_x": 599,
+      "native_bounds_inclusive": [
+        [
+          400,
+          620
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          5.131284979142947e-06,
+          3.345651149749756
+        ],
+        "Jx": [
+          -306.6156921386719,
+          306.6156921386719
+        ],
+        "ne": [
+          0.30303969979286194,
+          365.280517578125
+        ],
+        "Ex": [
+          -1.3323613405227661,
+          1.3323613405227661
+        ],
+        "Ey": [
+          -3.177792549133301,
+          3.177792549133301
+        ],
+        "Ez": [
+          -2.7718708515167236,
+          2.7718708515167236
+        ],
+        "Emag": [
+          6.973562904022401e-06,
+          3.1921589374542236
+        ]
+      },
+      "glyph_count": 3468,
+      "electric_glyph_count": 3468,
+      "fieldline_count": 46,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 3.345651149749756,
+        "Bmag_max_xyz": [
+          403,
+          388,
+          385
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 3.1921589374542236,
+        "Emag_max_xyz": [
+          403,
+          388,
+          385
+        ]
+      },
+      "native_shape_xyz": [
+        221,
+        301,
+        301
+      ]
+    },
+    "6": {
+      "Bpeak_xyz": [
+        606,
+        400,
+        376
+      ],
+      "head_x": 699,
+      "native_bounds_inclusive": [
+        [
+          450,
+          720
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.9542560443806e-06,
+          2.8123319149017334
+        ],
+        "Jx": [
+          -167.71609497070312,
+          167.71609497070312
+        ],
+        "ne": [
+          0.05483530834317207,
+          231.30984497070312
+        ],
+        "Ex": [
+          -1.0569345951080322,
+          1.0569345951080322
+        ],
+        "Ey": [
+          -2.2972497940063477,
+          2.2972497940063477
+        ],
+        "Ez": [
+          -2.224350929260254,
+          2.224350929260254
+        ],
+        "Emag": [
+          9.96282233245438e-06,
+          2.461764335632324
+        ]
+      },
+      "glyph_count": 4335,
+      "electric_glyph_count": 4335,
+      "fieldline_count": 37,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 2.8123319149017334,
+        "Bmag_max_xyz": [
+          512,
+          367,
+          373
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 2.461764335632324,
+        "Emag_max_xyz": [
+          512,
+          367,
+          373
+        ]
+      },
+      "native_shape_xyz": [
+        271,
+        301,
+        301
+      ]
+    },
+    "7": {
+      "Bpeak_xyz": [
+        713,
+        354,
+        393
+      ],
+      "head_x": 798,
+      "native_bounds_inclusive": [
+        [
+          500,
+          820
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          2.325904369354248
+        ],
+        "Jx": [
+          -201.6412811279297,
+          201.6412811279297
+        ],
+        "ne": [
+          0.026580004021525383,
+          235.12843322753906
+        ],
+        "Ex": [
+          -1.1277936697006226,
+          1.1277936697006226
+        ],
+        "Ey": [
+          -2.09698486328125,
+          2.09698486328125
+        ],
+        "Ez": [
+          -2.1235463619232178,
+          2.1235463619232178
+        ],
+        "Emag": [
+          8.648707080283202e-06,
+          2.282219886779785
+        ]
+      },
+      "glyph_count": 5202,
+      "electric_glyph_count": 5202,
+      "fieldline_count": 34,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 2.325904369354248,
+        "Bmag_max_xyz": [
+          650,
+          373,
+          374
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 2.282219886779785,
+        "Emag_max_xyz": [
+          573,
+          359,
+          350
+        ]
+      },
+      "native_shape_xyz": [
+        321,
+        301,
+        301
+      ]
+    },
+    "8": {
+      "Bpeak_xyz": [
+        870,
+        380,
+        419
+      ],
+      "head_x": 898,
+      "native_bounds_inclusive": [
+        [
+          550,
+          920
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          4.736594291898655e-06,
+          3.4438726902008057
+        ],
+        "Jx": [
+          -290.4698486328125,
+          290.4698486328125
+        ],
+        "ne": [
+          0.0,
+          234.26400756835938
+        ],
+        "Ex": [
+          -1.0195753574371338,
+          1.0195753574371338
+        ],
+        "Ey": [
+          -3.3591537475585938,
+          3.3591537475585938
+        ],
+        "Ez": [
+          -3.181955099105835,
+          3.181955099105835
+        ],
+        "Emag": [
+          1.694223283266183e-05,
+          3.3943960666656494
+        ]
+      },
+      "glyph_count": 6069,
+      "electric_glyph_count": 6069,
+      "fieldline_count": 48,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 3.4438726902008057,
+        "Bmag_max_xyz": [
+          550,
+          336,
+          361
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 3.3943960666656494,
+        "Emag_max_xyz": [
+          550,
+          337,
+          361
+        ]
+      },
+      "native_shape_xyz": [
+        371,
+        301,
+        301
+      ]
+    },
+    "9": {
+      "Bpeak_xyz": [
+        969,
+        381,
+        411
+      ],
+      "head_x": 998,
+      "native_bounds_inclusive": [
+        [
+          600,
+          1020
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          4.059582352056168e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -342.68414306640625,
+          342.68414306640625
+        ],
+        "ne": [
+          0.0,
+          230.8611297607422
+        ],
+        "Ex": [
+          -1.0278801918029785,
+          1.0278801918029785
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          1.7002923414111137e-05,
+          4.418026447296143
+        ]
+      },
+      "glyph_count": 6647,
+      "electric_glyph_count": 6647,
+      "fieldline_count": 61,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 4.549991130828857,
+        "Bmag_max_xyz": [
+          600,
+          339,
+          356
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 4.418026447296143,
+        "Emag_max_xyz": [
+          600,
+          340,
+          356
+        ]
+      },
+      "native_shape_xyz": [
+        421,
+        301,
+        301
+      ]
+    },
+    "10": {
+      "Bpeak_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "head_x": 1098,
+      "native_bounds_inclusive": [
+        [
+          700,
+          1120
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          3.0623205020674504e-06,
+          4.549991130828857
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.0,
+          365.280517578125
+        ],
+        "Ex": [
+          -3.653675079345703,
+          3.653675079345703
+        ],
+        "Ey": [
+          -3.8922715187072754,
+          3.8922715187072754
+        ],
+        "Ez": [
+          -3.8599987030029297,
+          3.8599987030029297
+        ],
+        "Emag": [
+          6.23956066192477e-06,
+          4.418026447296143
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.1311208203987917e-06,
+          3.7928311824798584
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.1961728036403656,
+          243.437255859375
+        ],
+        "Ex": [
+          -1.2217557430267334,
+          1.2217557430267334
+        ],
+        "Ey": [
+          -3.366269588470459,
+          3.366269588470459
+        ],
+        "Ez": [
+          -3.526090145111084,
+          3.526090145111084
+        ],
+        "Emag": [
+          9.176006642519496e-06,
+          3.754150867462158
+        ]
+      },
+      "glyph_count": 6647,
+      "electric_glyph_count": 6647,
+      "fieldline_count": 56,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 3.7928311824798584,
+        "Bmag_max_xyz": [
+          704,
+          366,
+          355
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 3.754150867462158,
+        "Emag_max_xyz": [
+          730,
+          395,
+          400
+        ]
+      },
+      "native_shape_xyz": [
+        421,
+        301,
+        301
+      ]
+    }
+  },
+  "version": "V9",
+  "default_transverse_bounds_inclusive": [
+    [
+      231,
+      531
+    ],
+    [
+      231,
+      531
+    ]
+  ],
+  "jet_center_yz": [
+    381,
+    381
+  ],
+  "3d_color_tables": {
+    "signed": "NCAR_XZ",
+    "positive": "NCAR_POS"
+  },
+  "indexing": "Zero-based stored indices, requested bounds inclusive; native spacing 1",
+  "default_x_schedule": {
+    "1": [
+      100,
+      200
+    ],
+    "2": [
+      100,
+      300
+    ],
+    "3": [
+      200,
+      400
+    ],
+    "4": [
+      300,
+      500
+    ],
+    "5": [
+      400,
+      620
+    ],
+    "6": [
+      450,
+      720
+    ],
+    "7": [
+      500,
+      820
+    ],
+    "8": [
+      550,
+      920
+    ],
+    "9": [
+      600,
+      1020
+    ],
+    "10": [
+      700,
+      1120
+    ]
+  },
+  "extraction": {
+    "1": {
+      "mode": "raw_native_extended",
+      "overlap_points": 529947,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 101
+    },
+    "2": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 201
+    },
+    "3": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 201
+    },
+    "4": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 201
+    },
+    "5": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 221
+    },
+    "6": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 271
+    },
+    "7": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 321
+    },
+    "8": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 371
+    },
+    "9": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1030301,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 421
+    },
+    "10": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1020100,
+      "raw_warnings": [],
+      "electric_profile_overlap_points": 421
+    }
+  }
+}
