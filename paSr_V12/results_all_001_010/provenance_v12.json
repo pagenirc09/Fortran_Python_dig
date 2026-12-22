@@ -1,0 +1,3355 @@
+{
+  "version": "V12",
+  "settings": {
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "out": "/scratch/09804/ramchandra58088/paSr_V12_full_001_010_1259589",
+    "nst": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "full_volume": true,
+    "volume_x_min": 100,
+    "axis_tick_step": 200,
+    "horizontal_stretch": 1.45,
+    "background_3d": "black",
+    "domain_stride": 4,
+    "read_slab_samples": 4,
+    "x_range": null,
+    "x_window": null,
+    "y_range": null,
+    "z_range": null,
+    "original_boxes": false,
+    "renderer": "software",
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "profile_dpi": 600,
+    "volume_resolution": 1200,
+    "volume_step": 0.8,
+    "optical_depth": 7.0,
+    "opacity_floor": 0.0,
+    "opacity_power": 0.8,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "color_range": "robust",
+    "component_scale": "independent",
+    "robust_percentile": 99.9,
+    "range_sample_count": 1000000,
+    "contrast": "asinh",
+    "weak_fraction": 0.005,
+    "density_reference": null,
+    "b_clim": null,
+    "clim": null,
+    "palette_3d": "reference",
+    "glyph_count": 10000,
+    "glyph_stride": null,
+    "glyph_scale": 1.15,
+    "glyph_sides": 12,
+    "glyph_min_length": 0.15,
+    "overlay_count": 2000,
+    "overlay_length": 0.68,
+    "overlay_min_b": 0.0,
+    "no_b_overlay": false,
+    "no_current_vectors": false,
+    "include_EJ_vectors": false,
+    "volume_fields": null,
+    "no_isosurfaces": false,
+    "contour_mode": "weak",
+    "j_contour_max": 30.0,
+    "contour_step": 2,
+    "contour_max_faces": 400000,
+    "contour_opacity": 0.38,
+    "no_fieldlines": false,
+    "line_seeds": 5,
+    "line_step": 1.0,
+    "line_length": 360.0,
+    "line_min_fraction": 0.001,
+    "no_vtk_export": true,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": false,
+    "only_3d": true,
+    "profiles_only": false
+  },
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "normalization": "V4 native field and moment conventions; J remains provisional; raw values unchanged.",
+  "spatial_sampling": "Uniform exact native samples after collocation; stride 1 retains all samples; stride >1 may miss fine structures. Full volume starts at volume_x_min (default 100) and includes all transverse stored boundary/guard cells when present.",
+  "range_method": "Approximate per-snapshot quantiles on a regular sublattice, maximum envelope across snapshots for global limits; exact extrema refer to retained samples, not unsampled native grid. Independent component scales are not directly color-comparable.",
+  "overlay_method": "B arrows are projected foreground directions, uniform 3D display length, colored by actual |B| using the same vector color scale and separate legend; not depth-occluded or a plane projection of a 2D field.",
+  "display_geometry": "Axis ticks in native indices, anchored at ROI bounds. Horizontal stretch is a page-only visual distortion, not a change to simulation coordinates or vector data. Set --horizontal-stretch 1 for equal projected aspect.",
+  "reference_palettes": {
+    "J_signed": [
+      "#ff0000",
+      "#f14747",
+      "#ff99cc",
+      "#0dcbed",
+      "#5338f4",
+      "#1400ff"
+    ],
+    "vector": [
+      "#0800ff",
+      "#00dfff",
+      "#00ff00",
+      "#ffff00",
+      "#ff0000"
+    ],
+    "scalar_positive": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.6
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.2,
+        1.0,
+        0.0
+      ],
+      [
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        0.75,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.0
+      ],
+      [
+        1.0,
+        0.55,
+        0.25
+      ],
+      [
+        1.0,
+        0.38,
+        0.0
+      ],
+      [
+        1.0,
+        0.2,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "scalar_signed_XZ": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.63
+      ],
+      [
+        0.0,
+        0.62,
+        0.8
+      ],
+      [
+        0.0,
+        0.75,
+        1.0
+      ],
+      [
+        0.25,
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0
+      ],
+      [
+        0.7,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.9,
+        0.55
+      ],
+      [
+        1.0,
+        0.8,
+        0.23
+      ],
+      [
+        1.0,
+        0.7,
+        0.18
+      ],
+      [
+        1.0,
+        0.6,
+        0.12
+      ],
+      [
+        1.0,
+        0.4,
+        0.12
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.75,
+        0.12,
+        0.38
+      ]
+    ],
+    "contours": "Six Jx levels assigned in ascending physical order; palette sampled/approximated visually, not original VisIt file."
+  },
+  "opacity": "Nonlinear display-only strength; density opacity determined by deviation around median transverse-boundary reference; no physical data altered.",
+  "xml_glyph_presets": {
+    "B": {
+      "source": "BvecpaSr10_720.xml + Bvec_paSrTr_10-720.xml",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "E": {
+      "source": "vecE4.xml (geometry adapted to solid cylinders)",
+      "nVectors": 10000,
+      "headSize": 0.1,
+      "stemWidth": 0.08,
+      "vectorOrigin": "Tail",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "J": {
+      "source": "BvecpaSr10_720.xml (geometry adapted for provisional J)",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    }
+  },
+  "xml_review": {
+    "provided": "12 VectorAttributes and 1 ContourAttributes",
+    "not_provided": [
+      "VolumeAttributes (transfer functions)",
+      "PseudocolorAttributes (scalar ranges)",
+      "IntegralCurveAttributes (field lines)",
+      "View3DAttributes (camera)",
+      "named custom color-table definition"
+    ],
+    "other_vector_presets": "Alternative 30000 vectors via --glyph-count 30000 (vecE3); vecBpa1 uniform sampling reflected in V11; other line-stem/small-head settings retained as alternatives."
+  },
+  "xml_contour_source": "Ap24Jxcounter.xml: fixed six contours available with --contour-mode xml",
+  "snapshots": {
+    "1": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        102,
+        483,
+        327
+      ],
+      "head_x": 200,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 33.05197525024414,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 22.320779628753705,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.23371805250644684,
+          "max": 0.2325347512960434,
+          "finite": 11761497,
+          "robust_abs": 0.0010929675980005556
+        },
+        "By": {
+          "min": -0.24981337785720825,
+          "max": 0.24979569017887115,
+          "finite": 11820600,
+          "robust_abs": 0.030610140435404075
+        },
+        "Bz": {
+          "min": -0.2498048096895218,
+          "max": 0.2498086541891098,
+          "finite": 11820600,
+          "robust_abs": 0.030620764678345236
+        },
+        "Bmag": {
+          "min": 2.666370733095391e-07,
+          "max": 0.3213158845901489,
+          "finite": 11761497,
+          "robust_abs": 0.06850870338827424
+        },
+        "Ex": {
+          "min": -0.13620567321777344,
+          "max": 0.9061620831489563,
+          "finite": 11880000,
+          "robust_abs": 0.011212535742670632
+        },
+        "Ey": {
+          "min": -0.4424239993095398,
+          "max": 0.8239930868148804,
+          "finite": 11820600,
+          "robust_abs": 0.013818592578173923
+        },
+        "Ez": {
+          "min": -0.44790786504745483,
+          "max": 0.8239921927452087,
+          "finite": 11820600,
+          "robust_abs": 0.014025938158857
+        },
+        "Emag": {
+          "min": 6.737695912306663e-08,
+          "max": 1.1017826795578003,
+          "finite": 11761497,
+          "robust_abs": 0.022729850823060428
+        },
+        "Jx": {
+          "min": -2.690640449523926,
+          "max": 4.698306083679199,
+          "finite": 11880000,
+          "robust_abs": 1.2952768516540702
+        },
+        "Jy": {
+          "min": -5.186542510986328,
+          "max": 2.880807638168335,
+          "finite": 11880000,
+          "robust_abs": 0.3330112240315203
+        },
+        "Jz": {
+          "min": -4.792837619781494,
+          "max": 3.1282505989074707,
+          "finite": 11880000,
+          "robust_abs": 0.33465543878081977
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 6.5014119148254395,
+          "finite": 11880000,
+          "robust_abs": 1.586734992504127
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.3213158845901489,
+        "Bmag_max_xyz": [
+          100,
+          328,
+          484
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.1017826795578003,
+        "Emag_max_xyz": [
+          100,
+          484,
+          384
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -1.399887115097129,
+            1.399887115097129
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 0,
+      "verification": {
+        "V4_coincident_points": 8750,
+        "V4_E_profile_points": 0
+      }
+    },
+    "2": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        245,
+        302,
+        327
+      ],
+      "head_x": 300,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 46.15945816040039,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 22.936111068725655,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.40279722213745117,
+          "max": 0.39876067638397217,
+          "finite": 11761497,
+          "robust_abs": 0.001314671290572779
+        },
+        "By": {
+          "min": -0.4279264509677887,
+          "max": 0.2897261083126068,
+          "finite": 11820600,
+          "robust_abs": 0.0946063411831949
+        },
+        "Bz": {
+          "min": -0.28963425755500793,
+          "max": 0.4267404079437256,
+          "finite": 11820600,
+          "robust_abs": 0.0949595512822298
+        },
+        "Bmag": {
+          "min": 1.995830984924396e-07,
+          "max": 0.5691426992416382,
+          "finite": 11761497,
+          "robust_abs": 0.17976747845113517
+        },
+        "Ex": {
+          "min": -0.2989344000816345,
+          "max": 1.5499783754348755,
+          "finite": 11880000,
+          "robust_abs": 0.049979856312276374
+        },
+        "Ey": {
+          "min": -0.6902626156806946,
+          "max": 0.8627846837043762,
+          "finite": 11820600,
+          "robust_abs": 0.022815529460087552
+        },
+        "Ez": {
+          "min": -0.6923877596855164,
+          "max": 0.8571897149085999,
+          "finite": 11820600,
+          "robust_abs": 0.02256413659639795
+        },
+        "Emag": {
+          "min": 9.704566394930225e-08,
+          "max": 1.582940697669983,
+          "finite": 11761497,
+          "robust_abs": 0.06093754096701774
+        },
+        "Jx": {
+          "min": -17.566062927246094,
+          "max": 19.391008377075195,
+          "finite": 11880000,
+          "robust_abs": 7.332019523622833
+        },
+        "Jy": {
+          "min": -5.387179851531982,
+          "max": 4.363606929779053,
+          "finite": 11880000,
+          "robust_abs": 0.5900082712173478
+        },
+        "Jz": {
+          "min": -4.857614517211914,
+          "max": 4.207005977630615,
+          "finite": 11880000,
+          "robust_abs": 0.5942165253162514
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 19.398744583129883,
+          "finite": 11880000,
+          "robust_abs": 7.332715332033527
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.5691426992416382,
+        "Bmag_max_xyz": [
+          100,
+          328,
+          484
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.582940697669983,
+        "Emag_max_xyz": [
+          100,
+          460,
+          448
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 1,
+      "verification": {
+        "V4_coincident_points": 16250,
+        "V4_E_profile_points": 0
+      }
+    },
+    "3": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        333,
+        321,
+        328
+      ],
+      "head_x": 399,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 129.9881134033203,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 30.67963037490858,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.5615581274032593,
+          "max": 0.5196083784103394,
+          "finite": 11761497,
+          "robust_abs": 0.019205011082813358
+        },
+        "By": {
+          "min": -0.5971126556396484,
+          "max": 0.6209739446640015,
+          "finite": 11820600,
+          "robust_abs": 0.2102755606621612
+        },
+        "Bz": {
+          "min": -0.6104605197906494,
+          "max": 0.6143300533294678,
+          "finite": 11820600,
+          "robust_abs": 0.21049701869489407
+        },
+        "Bmag": {
+          "min": 9.58661772187952e-08,
+          "max": 0.7054371237754822,
+          "finite": 11761497,
+          "robust_abs": 0.2773051006793983
+        },
+        "Ex": {
+          "min": -0.5357686281204224,
+          "max": 1.2316105365753174,
+          "finite": 11880000,
+          "robust_abs": 0.20698861420154815
+        },
+        "Ey": {
+          "min": -0.8660619258880615,
+          "max": 1.2158169746398926,
+          "finite": 11820600,
+          "robust_abs": 0.17425245229901
+        },
+        "Ez": {
+          "min": -0.883735179901123,
+          "max": 1.2186607122421265,
+          "finite": 11820600,
+          "robust_abs": 0.17123544113338598
+        },
+        "Emag": {
+          "min": 3.226157474500724e-08,
+          "max": 1.7177530527114868,
+          "finite": 11761497,
+          "robust_abs": 0.30227005109190985
+        },
+        "Jx": {
+          "min": -108.98818969726562,
+          "max": 81.25666046142578,
+          "finite": 11880000,
+          "robust_abs": 10.939993621826435
+        },
+        "Jy": {
+          "min": -19.820262908935547,
+          "max": 13.553956985473633,
+          "finite": 11880000,
+          "robust_abs": 2.718328129768414
+        },
+        "Jz": {
+          "min": -20.964935302734375,
+          "max": 16.57020378112793,
+          "finite": 11880000,
+          "robust_abs": 2.7023719463351616
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 109.0112075805664,
+          "finite": 11880000,
+          "robust_abs": 11.44929799270679
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.7054371237754822,
+        "Bmag_max_xyz": [
+          332,
+          320,
+          328
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.7177530527114868,
+        "Emag_max_xyz": [
+          100,
+          484,
+          428
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 2,
+      "verification": {
+        "V4_coincident_points": 15625,
+        "V4_E_profile_points": 0
+      }
+    },
+    "4": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        428,
+        450,
+        382
+      ],
+      "head_x": 499,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 264.4951171875,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 36.630290374756726,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.5538078546524048,
+          "max": 0.5684875249862671,
+          "finite": 11761497,
+          "robust_abs": 0.08244260907173226
+        },
+        "By": {
+          "min": -1.8061163425445557,
+          "max": 1.7205570936203003,
+          "finite": 11820600,
+          "robust_abs": 0.47985558012130103
+        },
+        "Bz": {
+          "min": -1.4562973976135254,
+          "max": 1.7670962810516357,
+          "finite": 11820600,
+          "robust_abs": 0.4933452314138442
+        },
+        "Bmag": {
+          "min": 3.8085198639237205e-07,
+          "max": 1.8766857385635376,
+          "finite": 11761497,
+          "robust_abs": 0.6360130082965089
+        },
+        "Ex": {
+          "min": -0.7971316576004028,
+          "max": 0.7602635025978088,
+          "finite": 11880000,
+          "robust_abs": 0.315472406148923
+        },
+        "Ey": {
+          "min": -1.3171160221099854,
+          "max": 1.7309808731079102,
+          "finite": 11820600,
+          "robust_abs": 0.36638530007008063
+        },
+        "Ez": {
+          "min": -1.6173880100250244,
+          "max": 1.7372560501098633,
+          "finite": 11820600,
+          "robust_abs": 0.35322566360239305
+        },
+        "Emag": {
+          "min": 3.900985490190578e-08,
+          "max": 1.7528648376464844,
+          "finite": 11761497,
+          "robust_abs": 0.5425102053284695
+        },
+        "Jx": {
+          "min": -224.48973083496094,
+          "max": 148.38589477539062,
+          "finite": 11880000,
+          "robust_abs": 23.154975990298425
+        },
+        "Jy": {
+          "min": -24.1448917388916,
+          "max": 25.750627517700195,
+          "finite": 11880000,
+          "robust_abs": 4.601227663040177
+        },
+        "Jz": {
+          "min": -24.556058883666992,
+          "max": 24.915084838867188,
+          "finite": 11880000,
+          "robust_abs": 4.58739228248603
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 224.49891662597656,
+          "finite": 11880000,
+          "robust_abs": 23.5884079513555
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 1.8766857385635376,
+        "Bmag_max_xyz": [
+          332,
+          384,
+          388
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.7528648376464844,
+        "Emag_max_xyz": [
+          332,
+          384,
+          388
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 3,
+      "verification": {
+        "V4_coincident_points": 16900,
+        "V4_E_profile_points": 0
+      }
+    },
+    "5": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        517,
+        387,
+        393
+      ],
+      "head_x": 599,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 714.4927368164062,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 39.31809020996096,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.5095856785774231,
+          "max": 0.41484931111335754,
+          "finite": 11761497,
+          "robust_abs": 0.11581511817872796
+        },
+        "By": {
+          "min": -2.9010815620422363,
+          "max": 3.1168053150177,
+          "finite": 11820600,
+          "robust_abs": 0.586967504620643
+        },
+        "Bz": {
+          "min": -3.3295745849609375,
+          "max": 2.698305130004883,
+          "finite": 11820600,
+          "robust_abs": 0.5986384180784333
+        },
+        "Bmag": {
+          "min": 1.1320222625954557e-07,
+          "max": 3.3334810733795166,
+          "finite": 11761497,
+          "robust_abs": 0.7911371532679248
+        },
+        "Ex": {
+          "min": -1.053954839706421,
+          "max": 1.2917771339416504,
+          "finite": 11880000,
+          "robust_abs": 0.4958191943168645
+        },
+        "Ey": {
+          "min": -3.177792549133301,
+          "max": 2.6228480339050293,
+          "finite": 11820600,
+          "robust_abs": 0.456830763399607
+        },
+        "Ez": {
+          "min": -2.972578525543213,
+          "max": 2.858212471008301,
+          "finite": 11820600,
+          "robust_abs": 0.44886047497392
+        },
+        "Emag": {
+          "min": 7.899792109355985e-08,
+          "max": 3.1847217082977295,
+          "finite": 11761497,
+          "robust_abs": 0.7562863276601128
+        },
+        "Jx": {
+          "min": -585.5786743164062,
+          "max": 123.08857727050781,
+          "finite": 11880000,
+          "robust_abs": 23.978617385865366
+        },
+        "Jy": {
+          "min": -27.823122024536133,
+          "max": 32.667213439941406,
+          "finite": 11880000,
+          "robust_abs": 5.14384799003616
+        },
+        "Jz": {
+          "min": -20.093854904174805,
+          "max": 30.710763931274414,
+          "finite": 11880000,
+          "robust_abs": 5.145279060363881
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 585.699951171875,
+          "finite": 11880000,
+          "robust_abs": 24.34791860198997
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 3.3334810733795166,
+        "Bmag_max_xyz": [
+          404,
+          388,
+          384
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 3.1847217082977295,
+        "Emag_max_xyz": [
+          404,
+          388,
+          384
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 15,
+      "verification": {
+        "V4_coincident_points": 15625,
+        "V4_E_profile_points": 0
+      }
+    },
+    "6": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        606,
+        400,
+        376
+      ],
+      "head_x": 699,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 1313.440673828125,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 42.40599517822418,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.47548365592956543,
+          "max": 0.4562188684940338,
+          "finite": 11761497,
+          "robust_abs": 0.12521835324168584
+        },
+        "By": {
+          "min": -6.719237804412842,
+          "max": 5.680097579956055,
+          "finite": 11820600,
+          "robust_abs": 0.7484385013580752
+        },
+        "Bz": {
+          "min": -5.57889461517334,
+          "max": 6.612502098083496,
+          "finite": 11820600,
+          "robust_abs": 0.7282933042049805
+        },
+        "Bmag": {
+          "min": 2.9444734650496684e-07,
+          "max": 6.758695602416992,
+          "finite": 11761497,
+          "robust_abs": 0.9710761979222856
+        },
+        "Ex": {
+          "min": -0.9626816511154175,
+          "max": 1.1658096313476562,
+          "finite": 11880000,
+          "robust_abs": 0.5567228049039924
+        },
+        "Ey": {
+          "min": -5.6343302726745605,
+          "max": 6.673318862915039,
+          "finite": 11820600,
+          "robust_abs": 0.609184809565549
+        },
+        "Ez": {
+          "min": -5.736085891723633,
+          "max": 6.736241340637207,
+          "finite": 11820600,
+          "robust_abs": 0.6203666272760134
+        },
+        "Emag": {
+          "min": 7.670713841889665e-08,
+          "max": 6.810523509979248,
+          "finite": 11761497,
+          "robust_abs": 0.8997382994294294
+        },
+        "Jx": {
+          "min": -1156.8499755859375,
+          "max": 152.69606018066406,
+          "finite": 11880000,
+          "robust_abs": 24.983996414184595
+        },
+        "Jy": {
+          "min": -28.15990447998047,
+          "max": 30.285511016845703,
+          "finite": 11880000,
+          "robust_abs": 5.130119421005338
+        },
+        "Jz": {
+          "min": -22.54753875732422,
+          "max": 22.46188735961914,
+          "finite": 11880000,
+          "robust_abs": 5.067751609802288
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 1157.160888671875,
+          "finite": 11880000,
+          "robust_abs": 25.287383850098436
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 6.758695602416992,
+        "Bmag_max_xyz": [
+          340,
+          384,
+          380
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 6.810523509979248,
+        "Emag_max_xyz": [
+          340,
+          384,
+          380
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 8
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 26,
+      "verification": {
+        "V4_coincident_points": 16250,
+        "V4_E_profile_points": 297
+      }
+    },
+    "7": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        713,
+        354,
+        393
+      ],
+      "head_x": 798,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 1188.8021240234375,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 44.697746810914246,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.4369432330131531,
+          "max": 0.41099482774734497,
+          "finite": 11761497,
+          "robust_abs": 0.1367574737071995
+        },
+        "By": {
+          "min": -6.55384635925293,
+          "max": 6.7880072593688965,
+          "finite": 11820600,
+          "robust_abs": 0.9285798280239873
+        },
+        "Bz": {
+          "min": -6.614546298980713,
+          "max": 7.01743221282959,
+          "finite": 11820600,
+          "robust_abs": 0.9208682205677423
+        },
+        "Bmag": {
+          "min": 6.639001526309585e-07,
+          "max": 7.223544597625732,
+          "finite": 11761497,
+          "robust_abs": 1.1615266182422659
+        },
+        "Ex": {
+          "min": -0.9060837626457214,
+          "max": 1.2019191980361938,
+          "finite": 11880000,
+          "robust_abs": 0.48855389803648425
+        },
+        "Ey": {
+          "min": -6.67390251159668,
+          "max": 6.983361721038818,
+          "finite": 11820600,
+          "robust_abs": 0.8312853026390947
+        },
+        "Ez": {
+          "min": -6.8130974769592285,
+          "max": 6.573012351989746,
+          "finite": 11820600,
+          "robust_abs": 0.8305964433550985
+        },
+        "Emag": {
+          "min": 6.059180179818213e-08,
+          "max": 7.219885349273682,
+          "finite": 11761497,
+          "robust_abs": 1.0922556984425074
+        },
+        "Jx": {
+          "min": -1013.3949584960938,
+          "max": 184.63043212890625,
+          "finite": 11880000,
+          "robust_abs": 24.489128311159366
+        },
+        "Jy": {
+          "min": -24.5689697265625,
+          "max": 28.63713836669922,
+          "finite": 11880000,
+          "robust_abs": 5.125980129242005
+        },
+        "Jz": {
+          "min": -24.65109634399414,
+          "max": 27.03907585144043,
+          "finite": 11880000,
+          "robust_abs": 4.926680574417203
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 1013.4660034179688,
+          "finite": 11880000,
+          "robust_abs": 24.785799072265842
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 7.223544597625732,
+        "Bmag_max_xyz": [
+          364,
+          380,
+          384
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 7.219885349273682,
+        "Emag_max_xyz": [
+          364,
+          380,
+          384
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 16
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 39,
+      "verification": {
+        "V4_coincident_points": 16250,
+        "V4_E_profile_points": 0
+      }
+    },
+    "8": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        870,
+        380,
+        419
+      ],
+      "head_x": 898,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 638.9813232421875,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 44.99765838623232,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.6410647034645081,
+          "max": 0.579845666885376,
+          "finite": 11761497,
+          "robust_abs": 0.16096556322277042
+        },
+        "By": {
+          "min": -4.814770698547363,
+          "max": 6.0276641845703125,
+          "finite": 11820600,
+          "robust_abs": 1.631838619113036
+        },
+        "Bz": {
+          "min": -5.544389724731445,
+          "max": 4.965800762176514,
+          "finite": 11820600,
+          "robust_abs": 1.6213143526316465
+        },
+        "Bmag": {
+          "min": 3.2466127208863327e-07,
+          "max": 6.086480617523193,
+          "finite": 11761497,
+          "robust_abs": 2.092853330373772
+        },
+        "Ex": {
+          "min": -0.896399974822998,
+          "max": 1.7273571491241455,
+          "finite": 11880000,
+          "robust_abs": 0.5531389755010644
+        },
+        "Ey": {
+          "min": -5.681925296783447,
+          "max": 5.07551383972168,
+          "finite": 11820600,
+          "robust_abs": 1.601698236108013
+        },
+        "Ez": {
+          "min": -6.131263732910156,
+          "max": 4.909204483032227,
+          "finite": 11820600,
+          "robust_abs": 1.6033275994062803
+        },
+        "Emag": {
+          "min": 2.1278196982166264e-07,
+          "max": 6.208265781402588,
+          "finite": 11761497,
+          "robust_abs": 2.091898170948042
+        },
+        "Jx": {
+          "min": -498.7018737792969,
+          "max": 224.54302978515625,
+          "finite": 11880000,
+          "robust_abs": 27.474988494875156
+        },
+        "Jy": {
+          "min": -25.577632904052734,
+          "max": 33.3531379699707,
+          "finite": 11880000,
+          "robust_abs": 4.963494667053631
+        },
+        "Jz": {
+          "min": -27.18745994567871,
+          "max": 39.180328369140625,
+          "finite": 11880000,
+          "robust_abs": 5.014205949783382
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 498.8700256347656,
+          "finite": 11880000,
+          "robust_abs": 27.85904613495058
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 6.086480617523193,
+        "Bmag_max_xyz": [
+          392,
+          384,
+          388
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 6.208265781402588,
+        "Emag_max_xyz": [
+          392,
+          384,
+          388
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 16
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 57,
+      "verification": {
+        "V4_coincident_points": 16250,
+        "V4_E_profile_points": 0
+      }
+    },
+    "9": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        969,
+        381,
+        411
+      ],
+      "head_x": 998,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 466.067626953125,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 46.56793544769369,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.6310502290725708,
+          "max": 0.6338367462158203,
+          "finite": 11761497,
+          "robust_abs": 0.18963314481079951
+        },
+        "By": {
+          "min": -4.229888916015625,
+          "max": 3.9097466468811035,
+          "finite": 11820600,
+          "robust_abs": 2.2396830723285674
+        },
+        "Bz": {
+          "min": -4.023758888244629,
+          "max": 4.19963264465332,
+          "finite": 11820600,
+          "robust_abs": 2.279851714849538
+        },
+        "Bmag": {
+          "min": 8.972644423010934e-07,
+          "max": 4.638248920440674,
+          "finite": 11761497,
+          "robust_abs": 2.899842533350014
+        },
+        "Ex": {
+          "min": -1.0223979949951172,
+          "max": 1.5062282085418701,
+          "finite": 11880000,
+          "robust_abs": 0.5482327872514726
+        },
+        "Ey": {
+          "min": -4.026060104370117,
+          "max": 4.03769063949585,
+          "finite": 11820600,
+          "robust_abs": 2.251559786796612
+        },
+        "Ez": {
+          "min": -3.8469395637512207,
+          "max": 4.210052490234375,
+          "finite": 11820600,
+          "robust_abs": 2.2286052520275508
+        },
+        "Emag": {
+          "min": 1.2212346689466358e-07,
+          "max": 4.624503135681152,
+          "finite": 11761497,
+          "robust_abs": 2.893748231172566
+        },
+        "Jx": {
+          "min": -420.0978088378906,
+          "max": 288.07257080078125,
+          "finite": 11880000,
+          "robust_abs": 26.91846422577107
+        },
+        "Jy": {
+          "min": -50.86539840698242,
+          "max": 31.674375534057617,
+          "finite": 11880000,
+          "robust_abs": 4.9498629188538885
+        },
+        "Jz": {
+          "min": -30.31035614013672,
+          "max": 54.742591857910156,
+          "finite": 11880000,
+          "robust_abs": 4.782958724975985
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 420.1090393066406,
+          "finite": 11880000,
+          "robust_abs": 27.13806060028373
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.638248920440674,
+        "Bmag_max_xyz": [
+          564,
+          360,
+          332
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 4.624503135681152,
+        "Emag_max_xyz": [
+          564,
+          360,
+          332
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 16
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 77,
+      "verification": {
+        "V4_coincident_points": 15625,
+        "V4_E_profile_points": 0
+      }
+    },
+    "10": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "head_x": 1098,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 551.4682006835938,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 48.37794437408554,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.8108275532722473,
+          "max": 0.6426825523376465,
+          "finite": 11761497,
+          "robust_abs": 0.19963306489586854
+        },
+        "By": {
+          "min": -3.9034476280212402,
+          "max": 3.4660134315490723,
+          "finite": 11820600,
+          "robust_abs": 2.4192822279932154
+        },
+        "Bz": {
+          "min": -3.457942008972168,
+          "max": 3.5674562454223633,
+          "finite": 11820600,
+          "robust_abs": 2.4280640659332877
+        },
+        "Bmag": {
+          "min": 9.84202870313311e-07,
+          "max": 4.242943286895752,
+          "finite": 11761497,
+          "robust_abs": 2.9534161942005435
+        },
+        "Ex": {
+          "min": -1.1088204383850098,
+          "max": 1.0286767482757568,
+          "finite": 11880000,
+          "robust_abs": 0.5351964437961642
+        },
+        "Ey": {
+          "min": -3.500237464904785,
+          "max": 3.49648380279541,
+          "finite": 11820600,
+          "robust_abs": 2.3827650585175313
+        },
+        "Ez": {
+          "min": -3.4555795192718506,
+          "max": 3.8370397090911865,
+          "finite": 11820600,
+          "robust_abs": 2.348651722908204
+        },
+        "Emag": {
+          "min": 2.455655874200602e-07,
+          "max": 4.167490005493164,
+          "finite": 11761497,
+          "robust_abs": 2.911676625967042
+        },
+        "Jx": {
+          "min": -489.2705078125,
+          "max": 374.9371337890625,
+          "finite": 11880000,
+          "robust_abs": 27.99774230194258
+        },
+        "Jy": {
+          "min": -50.260459899902344,
+          "max": 44.20881271362305,
+          "finite": 11880000,
+          "robust_abs": 4.925247121810984
+        },
+        "Jz": {
+          "min": -85.6884765625,
+          "max": 65.78399658203125,
+          "finite": 11880000,
+          "robust_abs": 4.844211822510268
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 489.29315185546875,
+          "finite": 11880000,
+          "robust_abs": 28.286155006409277
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5567228049039924,
+          "hi": 0.5567228049039924,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5567228049039924,
+          "width": 0.0027836140245199622,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -5.14384799003616,
+          "hi": 5.14384799003616,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.14384799003616,
+          "width": 0.0257192399501808,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -5.145279060363881,
+          "hi": 5.145279060363881,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 5.145279060363881,
+          "width": 0.02572639530181941,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.242943286895752,
+        "Bmag_max_xyz": [
+          624,
+          356,
+          324
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 4.167490005493164,
+        "Emag_max_xyz": [
+          624,
+          356,
+          324
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 16
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "rendered_levels": [
+            -0.41754210367799427,
+            -0.1391807012259981,
+            -0.02783614024519962,
+            0.02783614024519962,
+            0.1391807012259981,
+            0.41754210367799427
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 95,
+      "verification": {
+        "V4_coincident_points": 15625,
+        "V4_E_profile_points": 0
+      }
+    }
+  }
+}
