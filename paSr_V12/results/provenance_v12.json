@@ -1,0 +1,691 @@
+{
+  "version": "V12",
+  "settings": {
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "out": "/scratch/09804/ramchandra58088/paSr_V12_full_010_1259497",
+    "nst": [
+      10
+    ],
+    "full_volume": true,
+    "volume_x_min": 100,
+    "axis_tick_step": 200,
+    "horizontal_stretch": 1.45,
+    "background_3d": "black",
+    "domain_stride": 4,
+    "read_slab_samples": 4,
+    "x_range": null,
+    "x_window": null,
+    "y_range": null,
+    "z_range": null,
+    "original_boxes": false,
+    "renderer": "software",
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "profile_dpi": 600,
+    "volume_resolution": 1200,
+    "volume_step": 0.8,
+    "optical_depth": 7.0,
+    "opacity_floor": 0.0,
+    "opacity_power": 0.8,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "color_range": "robust",
+    "component_scale": "independent",
+    "robust_percentile": 99.9,
+    "range_sample_count": 1000000,
+    "contrast": "asinh",
+    "weak_fraction": 0.005,
+    "density_reference": null,
+    "b_clim": null,
+    "clim": null,
+    "palette_3d": "reference",
+    "glyph_count": 10000,
+    "glyph_stride": null,
+    "glyph_scale": 1.15,
+    "glyph_sides": 12,
+    "glyph_min_length": 0.15,
+    "overlay_count": 2000,
+    "overlay_length": 0.68,
+    "overlay_min_b": 0.0,
+    "no_b_overlay": false,
+    "no_current_vectors": false,
+    "include_EJ_vectors": false,
+    "volume_fields": null,
+    "no_isosurfaces": false,
+    "contour_mode": "weak",
+    "j_contour_max": 30.0,
+    "contour_step": 2,
+    "contour_max_faces": 400000,
+    "contour_opacity": 0.38,
+    "no_fieldlines": false,
+    "line_seeds": 5,
+    "line_step": 1.0,
+    "line_length": 360.0,
+    "line_min_fraction": 0.001,
+    "no_vtk_export": true,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": false,
+    "only_3d": true,
+    "profiles_only": false
+  },
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "normalization": "V4 native field and moment conventions; J remains provisional; raw values unchanged.",
+  "spatial_sampling": "Uniform exact native samples after collocation; stride 1 retains all samples; stride >1 may miss fine structures. Full volume starts at volume_x_min (default 100) and includes all transverse stored boundary/guard cells when present.",
+  "range_method": "Approximate per-snapshot quantiles on a regular sublattice, maximum envelope across snapshots for global limits; exact extrema refer to retained samples, not unsampled native grid. Independent component scales are not directly color-comparable.",
+  "overlay_method": "B arrows are projected foreground directions, uniform 3D display length, colored by actual |B| using the same vector color scale and separate legend; not depth-occluded or a plane projection of a 2D field.",
+  "display_geometry": "Axis ticks in native indices, anchored at ROI bounds. Horizontal stretch is a page-only visual distortion, not a change to simulation coordinates or vector data. Set --horizontal-stretch 1 for equal projected aspect.",
+  "reference_palettes": {
+    "J_signed": [
+      "#ff0000",
+      "#f14747",
+      "#ff99cc",
+      "#0dcbed",
+      "#5338f4",
+      "#1400ff"
+    ],
+    "vector": [
+      "#0800ff",
+      "#00dfff",
+      "#00ff00",
+      "#ffff00",
+      "#ff0000"
+    ],
+    "scalar_positive": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.6
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.2,
+        1.0,
+        0.0
+      ],
+      [
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        0.75,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.0
+      ],
+      [
+        1.0,
+        0.55,
+        0.25
+      ],
+      [
+        1.0,
+        0.38,
+        0.0
+      ],
+      [
+        1.0,
+        0.2,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "scalar_signed_XZ": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.63
+      ],
+      [
+        0.0,
+        0.62,
+        0.8
+      ],
+      [
+        0.0,
+        0.75,
+        1.0
+      ],
+      [
+        0.25,
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0
+      ],
+      [
+        0.7,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.9,
+        0.55
+      ],
+      [
+        1.0,
+        0.8,
+        0.23
+      ],
+      [
+        1.0,
+        0.7,
+        0.18
+      ],
+      [
+        1.0,
+        0.6,
+        0.12
+      ],
+      [
+        1.0,
+        0.4,
+        0.12
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.75,
+        0.12,
+        0.38
+      ]
+    ],
+    "contours": "Six Jx levels assigned in ascending physical order; palette sampled/approximated visually, not original VisIt file."
+  },
+  "opacity": "Nonlinear display-only strength; density opacity determined by deviation around median transverse-boundary reference; no physical data altered.",
+  "xml_glyph_presets": {
+    "B": {
+      "source": "BvecpaSr10_720.xml + Bvec_paSrTr_10-720.xml",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "E": {
+      "source": "vecE4.xml (geometry adapted to solid cylinders)",
+      "nVectors": 10000,
+      "headSize": 0.1,
+      "stemWidth": 0.08,
+      "vectorOrigin": "Tail",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "J": {
+      "source": "BvecpaSr10_720.xml (geometry adapted for provisional J)",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    }
+  },
+  "xml_review": {
+    "provided": "12 VectorAttributes and 1 ContourAttributes",
+    "not_provided": [
+      "VolumeAttributes (transfer functions)",
+      "PseudocolorAttributes (scalar ranges)",
+      "IntegralCurveAttributes (field lines)",
+      "View3DAttributes (camera)",
+      "named custom color-table definition"
+    ],
+    "other_vector_presets": "Alternative 30000 vectors via --glyph-count 30000 (vecE3); vecBpa1 uniform sampling reflected in V11; other line-stem/small-head settings retained as alternatives."
+  },
+  "xml_contour_source": "Ap24Jxcounter.xml: fixed six contours available with --contour-mode xml",
+  "snapshots": {
+    "10": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "head_x": 1098,
+      "sample_stats": {
+        "ne": {
+          "min": 0.0,
+          "max": 551.4682006835938,
+          "finite": 11880000,
+          "robust_low": 0.0,
+          "robust_high": 48.37794437408554,
+          "density_reference": 0.0
+        },
+        "Bx": {
+          "min": -0.8108275532722473,
+          "max": 0.6426825523376465,
+          "finite": 11761497,
+          "robust_abs": 0.19963306489586854
+        },
+        "By": {
+          "min": -3.9034476280212402,
+          "max": 3.4660134315490723,
+          "finite": 11820600,
+          "robust_abs": 2.4192822279932154
+        },
+        "Bz": {
+          "min": -3.457942008972168,
+          "max": 3.5674562454223633,
+          "finite": 11820600,
+          "robust_abs": 2.4280640659332877
+        },
+        "Bmag": {
+          "min": 9.84202870313311e-07,
+          "max": 4.242943286895752,
+          "finite": 11761497,
+          "robust_abs": 2.9534161942005435
+        },
+        "Ex": {
+          "min": -1.1088204383850098,
+          "max": 1.0286767482757568,
+          "finite": 11880000,
+          "robust_abs": 0.5351964437961642
+        },
+        "Ey": {
+          "min": -3.500237464904785,
+          "max": 3.49648380279541,
+          "finite": 11820600,
+          "robust_abs": 2.3827650585175313
+        },
+        "Ez": {
+          "min": -3.4555795192718506,
+          "max": 3.8370397090911865,
+          "finite": 11820600,
+          "robust_abs": 2.348651722908204
+        },
+        "Emag": {
+          "min": 2.455655874200602e-07,
+          "max": 4.167490005493164,
+          "finite": 11761497,
+          "robust_abs": 2.911676625967042
+        },
+        "Jx": {
+          "min": -489.2705078125,
+          "max": 374.9371337890625,
+          "finite": 11880000,
+          "robust_abs": 27.99774230194258
+        },
+        "Jy": {
+          "min": -50.260459899902344,
+          "max": 44.20881271362305,
+          "finite": 11880000,
+          "robust_abs": 4.925247121810984
+        },
+        "Jz": {
+          "min": -85.6884765625,
+          "max": 65.78399658203125,
+          "finite": 11880000,
+          "robust_abs": 4.844211822510268
+        },
+        "Jmag": {
+          "min": 0.0,
+          "max": 489.29315185546875,
+          "finite": 11880000,
+          "robust_abs": 28.286155006409277
+        }
+      },
+      "color_specs": {
+        "ne": {
+          "lo": 0.0,
+          "hi": 48.37794437408554,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 48.37794437408554,
+          "width": 0.2418897218704277,
+          "contrast": "asinh"
+        },
+        "Bx": {
+          "lo": -0.19963306489586854,
+          "hi": 0.19963306489586854,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.19963306489586854,
+          "width": 0.0009981653244793428,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -2.4192822279932154,
+          "hi": 2.4192822279932154,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4192822279932154,
+          "width": 0.012096411139966077,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -2.4280640659332877,
+          "hi": 2.4280640659332877,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.4280640659332877,
+          "width": 0.01214032032966644,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.9534161942005435,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.9534161942005435,
+          "width": 0.014767080971002718,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.5351964437961642,
+          "hi": 0.5351964437961642,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.5351964437961642,
+          "width": 0.002675982218980821,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -2.3827650585175313,
+          "hi": 2.3827650585175313,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.3827650585175313,
+          "width": 0.011913825292587657,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -2.348651722908204,
+          "hi": 2.348651722908204,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 2.348651722908204,
+          "width": 0.01174325861454102,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 2.911676625967042,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.911676625967042,
+          "width": 0.014558383129835211,
+          "contrast": "asinh"
+        },
+        "Jx": {
+          "lo": -27.99774230194258,
+          "hi": 27.99774230194258,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 27.99774230194258,
+          "width": 0.1399887115097129,
+          "contrast": "asinh"
+        },
+        "Jy": {
+          "lo": -4.925247121810984,
+          "hi": 4.925247121810984,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 4.925247121810984,
+          "width": 0.02462623560905492,
+          "contrast": "asinh"
+        },
+        "Jz": {
+          "lo": -4.844211822510268,
+          "hi": 4.844211822510268,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 4.844211822510268,
+          "width": 0.024221059112551343,
+          "contrast": "asinh"
+        },
+        "Jmag": {
+          "lo": 0.0,
+          "hi": 28.286155006409277,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 28.286155006409277,
+          "width": 0.1414307750320464,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.242943286895752,
+        "Bmag_max_xyz": [
+          624,
+          356,
+          324
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 4.167490005493164,
+        "Emag_max_xyz": [
+          624,
+          356,
+          324
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748,
+        "J": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Jx": {
+          "requested_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "rendered_levels": [
+            -20.998306726456935,
+            -6.999435575485645,
+            -1.399887115097129,
+            1.399887115097129,
+            6.999435575485645,
+            20.998306726456935
+          ],
+          "native_display_stride": 16
+        },
+        "Ex": {
+          "requested_levels": [
+            -0.4013973328471231,
+            -0.13379911094904104,
+            -0.02675982218980821,
+            0.02675982218980821,
+            0.13379911094904104,
+            0.4013973328471231
+          ],
+          "rendered_levels": [
+            -0.4013973328471231,
+            -0.13379911094904104,
+            -0.02675982218980821,
+            0.02675982218980821,
+            0.13379911094904104,
+            0.4013973328471231
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 95,
+      "verification": {
+        "V4_coincident_points": 15625,
+        "V4_E_profile_points": 0
+      }
+    }
+  }
+}
