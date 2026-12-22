@@ -1,0 +1,436 @@
+{
+  "source": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "nst": [
+    10
+  ],
+  "settings": {
+    "v4_results": "/scratch/09804/ramchandra58088/paSr_V4_results_1255649",
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "out": "paSr_V10_test_010_1259127",
+    "nst": [
+      10
+    ],
+    "x_range": null,
+    "x_window": null,
+    "original_boxes": false,
+    "y_range": [
+      231,
+      531
+    ],
+    "z_range": [
+      231,
+      531
+    ],
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "profile_dpi": 600,
+    "renderer": "software",
+    "vtk_image_size": 6000,
+    "volume_resolution": 1200,
+    "volume_step": 0.7,
+    "opacity": 0.1,
+    "opacity_floor": 0.12,
+    "opacity_power": 1.7,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "glyph_stride": null,
+    "glyph_count": 10000,
+    "glyph_scale": 1.15,
+    "glyph_cap": 1.35,
+    "glyph_sides": 12,
+    "palette_3d": "detailed",
+    "b_clim": [
+      0.2,
+      2.0
+    ],
+    "data_b_limits": false,
+    "j_contour_max": 30.0,
+    "contour_step": 2,
+    "contour_opacity": 0.5,
+    "no_isosurfaces": false,
+    "no_current_vectors": false,
+    "volume_fields": null,
+    "line_seeds": 5,
+    "line_step": 0.5,
+    "line_length": 180.0,
+    "line_min_fraction": 0.015,
+    "no_fieldlines": false,
+    "no_vtk_export": true,
+    "include_EJ_vectors": false,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": false,
+    "only_3d": true,
+    "profiles_only": false
+  },
+  "normalization": "Native collocated B and E, V4 overlap validation; J is provisional.",
+  "volume": "Full native volume ray integration, detailed or NCAR 3D palettes; opacity is display-only. Backend: software",
+  "vectors": "Native Cartesian B/E/J vectors sampled on a deterministic native lattice. Color follows physical magnitude; glyph length scales with magnitude and lattice spacing, with display cap. Head/tail anchor is geometry only.",
+  "fieldlines": "Trilinear interpolation, bidirectional RK4 spatial field-line tracing; not particle trajectories.",
+  "profiles": "Individual native spatial V4 CSV columns; global or snapshot limits; time series are fixed probes or moving peak explicitly distinguished.",
+  "snapshots": {
+    "10": {
+      "Bpeak_xyz": [
+        1071,
+        391,
+        309
+      ],
+      "head_x": 1098,
+      "native_bounds_inclusive": [
+        [
+          700,
+          1120
+        ],
+        [
+          231,
+          531
+        ],
+        [
+          231,
+          531
+        ]
+      ],
+      "limits": {
+        "Bmag": [
+          0.2,
+          2.0
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.1961728036403656,
+          243.437255859375
+        ],
+        "Ex": [
+          -3.526090145111084,
+          3.526090145111084
+        ],
+        "Ey": [
+          -3.526090145111084,
+          3.526090145111084
+        ],
+        "Ez": [
+          -3.526090145111084,
+          3.526090145111084
+        ],
+        "Emag": [
+          0.0,
+          3.754150867462158
+        ],
+        "Jy": [
+          -63.896888732910156,
+          63.896888732910156
+        ],
+        "Jz": [
+          -85.6884765625,
+          85.6884765625
+        ],
+        "Jmag": [
+          0.0,
+          418.04205322265625
+        ]
+      },
+      "local_limits": {
+        "Bmag": [
+          3.1311208203987917e-06,
+          3.7928311824798584
+        ],
+        "Jx": [
+          -411.6023864746094,
+          411.6023864746094
+        ],
+        "ne": [
+          0.1961728036403656,
+          243.437255859375
+        ],
+        "Ex": [
+          -1.2217557430267334,
+          1.2217557430267334
+        ],
+        "Ey": [
+          -3.366269588470459,
+          3.366269588470459
+        ],
+        "Ez": [
+          -3.526090145111084,
+          3.526090145111084
+        ],
+        "Emag": [
+          9.176006642519496e-06,
+          3.754150867462158
+        ],
+        "Jy": [
+          -63.896888732910156,
+          63.896888732910156
+        ],
+        "Jz": [
+          -85.6884765625,
+          85.6884765625
+        ],
+        "Jmag": [
+          0.0005455842474475503,
+          418.04205322265625
+        ]
+      },
+      "glyph_count": 9386,
+      "electric_glyph_count": 9386,
+      "current_glyph_count": 9386,
+      "contour_levels": {
+        "Jx": [
+          -30.0,
+          -20.0,
+          -10.0,
+          10.0,
+          20.0,
+          30.0
+        ],
+        "Ex": []
+      },
+      "fieldline_count": 155,
+      "original_ROI_peak_inside_region": true,
+      "region_magnetic_maximum": {
+        "Bmag_max": 3.7928311824798584,
+        "Bmag_max_xyz": [
+          704,
+          366,
+          355
+        ]
+      },
+      "region_electric_maximum": {
+        "Emag_max": 3.754150867462158,
+        "Emag_max_xyz": [
+          730,
+          395,
+          400
+        ]
+      },
+      "native_shape_xyz": [
+        421,
+        301,
+        301
+      ]
+    }
+  },
+  "version": "V10",
+  "default_transverse_bounds_inclusive": [
+    [
+      231,
+      531
+    ],
+    [
+      231,
+      531
+    ]
+  ],
+  "jet_center_yz": [
+    381,
+    381
+  ],
+  "3d_color_tables": {
+    "Bmag": "turbo",
+    "Emag": "inferno",
+    "Jmag": "plasma",
+    "ne": "viridis",
+    "Jx": "RdBu_r",
+    "Jy": "RdBu_r",
+    "Jz": "RdBu_r",
+    "Ex": "RdBu_r",
+    "Ey": "RdBu_r",
+    "Ez": "RdBu_r"
+  },
+  "xml_glyph_presets": {
+    "B": {
+      "source": "BvecpaSr10_720.xml + Bvec_paSrTr_10-720.xml",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "E": {
+      "source": "vecE4.xml (geometry adapted to solid cylinders)",
+      "nVectors": 10000,
+      "headSize": 0.1,
+      "stemWidth": 0.08,
+      "vectorOrigin": "Tail",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "J": {
+      "source": "BvecpaSr10_720.xml (geometry adapted for provisional J)",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    }
+  },
+  "xml_current_contour_source": "Ap24Jxcounter.xml; six symmetric nonzero levels adapted from range -30..30",
+  "indexing": "Zero-based stored indices, requested bounds inclusive; native spacing 1",
+  "default_x_schedule": {
+    "1": [
+      100,
+      200
+    ],
+    "2": [
+      100,
+      300
+    ],
+    "3": [
+      200,
+      400
+    ],
+    "4": [
+      300,
+      500
+    ],
+    "5": [
+      400,
+      620
+    ],
+    "6": [
+      450,
+      720
+    ],
+    "7": [
+      500,
+      820
+    ],
+    "8": [
+      550,
+      920
+    ],
+    "9": [
+      600,
+      1020
+    ],
+    "10": [
+      700,
+      1120
+    ]
+  },
+  "extraction": {
+    "10": {
+      "mode": "raw_native_extended",
+      "overlap_points": 1020100,
+      "raw_warnings": [],
+      "current_Jx_verified": true,
+      "electric_profile_overlap_points": 421
+    }
+  }
+}
