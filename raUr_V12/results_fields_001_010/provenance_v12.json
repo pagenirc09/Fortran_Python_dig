@@ -1,0 +1,2360 @@
+{
+  "version": "V12-fields-only",
+  "excluded_diagnostics": [
+    "Jx",
+    "Jy",
+    "Jz",
+    "Jmag",
+    "ne",
+    "density-defined jet head",
+    "V4 overlap validation"
+  ],
+  "settings": {
+    "folder": "/scratch/09804/ramchandra58088/3DdataraUr",
+    "config": null,
+    "out": "/scratch/09804/ramchandra58088/raUr_V12_fields_001_010_1278269",
+    "nst": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "full_volume": true,
+    "volume_x_min": 100,
+    "axis_tick_step": 200,
+    "horizontal_stretch": 1.45,
+    "background_3d": "black",
+    "domain_stride": 4,
+    "read_slab_samples": 4,
+    "x_range": null,
+    "x_window": null,
+    "y_range": null,
+    "z_range": null,
+    "original_boxes": false,
+    "renderer": "software",
+    "formats": [
+      "png"
+    ],
+    "dpi": 600,
+    "profile_dpi": 600,
+    "volume_resolution": 1200,
+    "volume_step": 0.8,
+    "optical_depth": 7.0,
+    "opacity_floor": 0.0,
+    "opacity_power": 0.8,
+    "elevation": 24.0,
+    "azimuth": -55.0,
+    "scale": "global",
+    "color_range": "robust",
+    "component_scale": "independent",
+    "robust_percentile": 99.9,
+    "range_sample_count": 1000000,
+    "contrast": "asinh",
+    "weak_fraction": 0.005,
+    "density_reference": null,
+    "b_clim": null,
+    "clim": null,
+    "palette_3d": "reference",
+    "glyph_count": 10000,
+    "glyph_stride": null,
+    "glyph_scale": 1.15,
+    "glyph_sides": 12,
+    "glyph_min_length": 0.15,
+    "overlay_count": 2000,
+    "overlay_length": 0.68,
+    "overlay_min_b": 0.0,
+    "no_b_overlay": false,
+    "no_current_vectors": false,
+    "include_EJ_vectors": false,
+    "volume_fields": null,
+    "no_isosurfaces": false,
+    "contour_mode": "weak",
+    "j_contour_max": 30.0,
+    "contour_step": 2,
+    "contour_max_faces": 400000,
+    "contour_opacity": 0.38,
+    "no_fieldlines": false,
+    "line_seeds": 5,
+    "line_step": 1.0,
+    "line_length": 360.0,
+    "line_min_fraction": 0.001,
+    "no_vtk_export": true,
+    "profile_fields": [
+      "Bx",
+      "By",
+      "Bz",
+      "Bmag",
+      "Ex",
+      "Ey",
+      "Ez",
+      "Emag",
+      "ne",
+      "np",
+      "ntot",
+      "nj",
+      "Jx",
+      "Jy",
+      "Jz",
+      "Jmag"
+    ],
+    "profile_scale": "global",
+    "time_series_all": false,
+    "only_3d": true,
+    "profiles_only": false
+  },
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "normalization": "V12 field-reader conventions; B and E record structure checked; physical normalization and writer layout require independent confirmation; no particle moments read.",
+  "spatial_sampling": "Uniform exact native samples after collocation; stride 1 retains all samples; stride >1 may miss fine structures. Full volume starts at volume_x_min (default 100) and includes all transverse stored boundary/guard cells when present.",
+  "range_method": "Approximate per-snapshot quantiles on a regular sublattice, maximum envelope across snapshots for global limits; exact extrema refer to retained samples, not unsampled native grid. Independent component scales are not directly color-comparable.",
+  "overlay_method": "B arrows are projected foreground directions, uniform 3D display length, colored by actual |B| using the same vector color scale and separate legend; not depth-occluded or a plane projection of a 2D field.",
+  "display_geometry": "Axis ticks in native indices, anchored at ROI bounds. Horizontal stretch is a page-only visual distortion, not a change to simulation coordinates or vector data. Set --horizontal-stretch 1 for equal projected aspect.",
+  "reference_palettes": {
+    "J_signed": [
+      "#ff0000",
+      "#f14747",
+      "#ff99cc",
+      "#0dcbed",
+      "#5338f4",
+      "#1400ff"
+    ],
+    "vector": [
+      "#0800ff",
+      "#00dfff",
+      "#00ff00",
+      "#ffff00",
+      "#ff0000"
+    ],
+    "scalar_positive": [
+      [
+        0.0,
+        0.0,
+        1.0
+      ],
+      [
+        0.0,
+        0.5,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        1.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.6
+      ],
+      [
+        0.0,
+        1.0,
+        0.0
+      ],
+      [
+        0.2,
+        1.0,
+        0.0
+      ],
+      [
+        0.5,
+        1.0,
+        0.0
+      ],
+      [
+        0.75,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        1.0,
+        0.0
+      ],
+      [
+        1.0,
+        0.8,
+        0.0
+      ],
+      [
+        1.0,
+        0.55,
+        0.25
+      ],
+      [
+        1.0,
+        0.38,
+        0.0
+      ],
+      [
+        1.0,
+        0.2,
+        0.0
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ]
+    ],
+    "scalar_signed_XZ": [
+      [
+        0.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.5,
+        0.63
+      ],
+      [
+        0.0,
+        0.62,
+        0.8
+      ],
+      [
+        0.0,
+        0.75,
+        1.0
+      ],
+      [
+        0.25,
+        1.0,
+        1.0
+      ],
+      [
+        0.5,
+        1.0,
+        1.0
+      ],
+      [
+        0.7,
+        1.0,
+        1.0
+      ],
+      [
+        1.0,
+        0.9,
+        0.55
+      ],
+      [
+        1.0,
+        0.8,
+        0.23
+      ],
+      [
+        1.0,
+        0.7,
+        0.18
+      ],
+      [
+        1.0,
+        0.6,
+        0.12
+      ],
+      [
+        1.0,
+        0.4,
+        0.12
+      ],
+      [
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.75,
+        0.12,
+        0.38
+      ]
+    ],
+    "contours": "Six Jx levels assigned in ascending physical order; palette sampled/approximated visually, not original VisIt file."
+  },
+  "opacity": "Nonlinear display-only strength; density opacity determined by deviation around median transverse-boundary reference; no physical data altered.",
+  "xml_glyph_presets": {
+    "B": {
+      "source": "BvecpaSr10_720.xml + Bvec_paSrTr_10-720.xml",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "E": {
+      "source": "vecE4.xml (geometry adapted to solid cylinders)",
+      "nVectors": 10000,
+      "headSize": 0.1,
+      "stemWidth": 0.08,
+      "vectorOrigin": "Tail",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    },
+    "J": {
+      "source": "BvecpaSr10_720.xml (geometry adapted for provisional J)",
+      "nVectors": 10000,
+      "headSize": 0.3,
+      "stemWidth": 0.1,
+      "vectorOrigin": "Head",
+      "geometryQuality": "High",
+      "lineStem": "Cylinder",
+      "scaleByMagnitude": true
+    }
+  },
+  "xml_review": {
+    "provided": "12 VectorAttributes and 1 ContourAttributes",
+    "not_provided": [
+      "VolumeAttributes (transfer functions)",
+      "PseudocolorAttributes (scalar ranges)",
+      "IntegralCurveAttributes (field lines)",
+      "View3DAttributes (camera)",
+      "named custom color-table definition"
+    ],
+    "other_vector_presets": "Alternative 30000 vectors via --glyph-count 30000 (vecE3); vecBpa1 uniform sampling reflected in V11; other line-stem/small-head settings retained as alternatives."
+  },
+  "xml_contour_source": "Ap24Jxcounter.xml: fixed six contours available with --contour-mode xml",
+  "snapshots": {
+    "1": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.21678853034973145,
+          "max": 0.2173769176006317,
+          "finite": 11761497,
+          "robust_abs": 0.00098315156018363
+        },
+        "By": {
+          "min": -0.24987617135047913,
+          "max": 0.24985845386981964,
+          "finite": 11820600,
+          "robust_abs": 0.03066560000555115
+        },
+        "Bz": {
+          "min": -0.24986891448497772,
+          "max": 0.2498704344034195,
+          "finite": 11820600,
+          "robust_abs": 0.030315145006413295
+        },
+        "Bmag": {
+          "min": 1.3163464984700113e-07,
+          "max": 0.30078649520874023,
+          "finite": 11761497,
+          "robust_abs": 0.07382552463561642
+        },
+        "Ex": {
+          "min": -0.32266172766685486,
+          "max": 0.7984266877174377,
+          "finite": 11880000,
+          "robust_abs": 0.01573465056717495
+        },
+        "Ey": {
+          "min": -0.31897303462028503,
+          "max": 0.6847804188728333,
+          "finite": 11820600,
+          "robust_abs": 0.017227471658960807
+        },
+        "Ez": {
+          "min": -0.3216326832771301,
+          "max": 0.6801451444625854,
+          "finite": 11820600,
+          "robust_abs": 0.017276941424236837
+        },
+        "Emag": {
+          "min": 1.1104985730980843e-07,
+          "max": 0.9223328828811646,
+          "finite": 11761497,
+          "robust_abs": 0.02935437729209662
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.30078649520874023,
+        "Bmag_max_xyz": [
+          100,
+          484,
+          328
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 0.9223328828811646,
+        "Emag_max_xyz": [
+          100,
+          484,
+          380
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 0,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "2": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.39779818058013916,
+          "max": 0.3946627974510193,
+          "finite": 11761497,
+          "robust_abs": 0.0011076599466614684
+        },
+        "By": {
+          "min": -0.4208844304084778,
+          "max": 0.27549928426742554,
+          "finite": 11820600,
+          "robust_abs": 0.06727208181471261
+        },
+        "Bz": {
+          "min": -0.27554014325141907,
+          "max": 0.42200034856796265,
+          "finite": 11820600,
+          "robust_abs": 0.06656889863312274
+        },
+        "Bmag": {
+          "min": 6.04910894708155e-07,
+          "max": 0.554502546787262,
+          "finite": 11761497,
+          "robust_abs": 0.13376697227359136
+        },
+        "Ex": {
+          "min": -0.6851029396057129,
+          "max": 1.3454365730285645,
+          "finite": 11880000,
+          "robust_abs": 0.03869266986846955
+        },
+        "Ey": {
+          "min": -0.6350785493850708,
+          "max": 0.8186486959457397,
+          "finite": 11820600,
+          "robust_abs": 0.017298075219616637
+        },
+        "Ez": {
+          "min": -0.6403824090957642,
+          "max": 0.8197458982467651,
+          "finite": 11820600,
+          "robust_abs": 0.0173852422218772
+        },
+        "Emag": {
+          "min": 8.025016740020874e-08,
+          "max": 1.3936785459518433,
+          "finite": 11761497,
+          "robust_abs": 0.04491330504045392
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.554502546787262,
+        "Bmag_max_xyz": [
+          100,
+          328,
+          484
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.3936785459518433,
+        "Emag_max_xyz": [
+          100,
+          448,
+          460
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 3,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "3": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.5079456567764282,
+          "max": 0.4866871237754822,
+          "finite": 11761497,
+          "robust_abs": 0.00516399373160713
+        },
+        "By": {
+          "min": -0.6011006832122803,
+          "max": 0.8631766438484192,
+          "finite": 11820600,
+          "robust_abs": 0.1517099956572062
+        },
+        "Bz": {
+          "min": -0.7269025444984436,
+          "max": 0.5734285116195679,
+          "finite": 11820600,
+          "robust_abs": 0.1503391624093089
+        },
+        "Bmag": {
+          "min": 1.1621230555647344e-07,
+          "max": 0.8631933927536011,
+          "finite": 11761497,
+          "robust_abs": 0.21671926435828315
+        },
+        "Ex": {
+          "min": -0.8294309377670288,
+          "max": 1.6257719993591309,
+          "finite": 11880000,
+          "robust_abs": 0.1230456092953776
+        },
+        "Ey": {
+          "min": -0.7464077472686768,
+          "max": 0.8202956914901733,
+          "finite": 11820600,
+          "robust_abs": 0.07643129919469464
+        },
+        "Ez": {
+          "min": -0.7342544794082642,
+          "max": 0.8390968441963196,
+          "finite": 11820600,
+          "robust_abs": 0.07662822143733898
+        },
+        "Emag": {
+          "min": 7.750070807333032e-08,
+          "max": 1.6652805805206299,
+          "finite": 11761497,
+          "robust_abs": 0.17375000484287825
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 0.8631933927536011,
+        "Bmag_max_xyz": [
+          100,
+          364,
+          488
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.6652805805206299,
+        "Emag_max_xyz": [
+          100,
+          472,
+          436
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 4,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "4": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.5497870445251465,
+          "max": 0.47216418385505676,
+          "finite": 11761497,
+          "robust_abs": 0.06879515706748923
+        },
+        "By": {
+          "min": -2.400831937789917,
+          "max": 2.0403871536254883,
+          "finite": 11820600,
+          "robust_abs": 0.4325941807925896
+        },
+        "Bz": {
+          "min": -2.174391746520996,
+          "max": 2.393977165222168,
+          "finite": 11820600,
+          "robust_abs": 0.42803412693740905
+        },
+        "Bmag": {
+          "min": 4.114762361950852e-07,
+          "max": 2.404207944869995,
+          "finite": 11761497,
+          "robust_abs": 0.6141717094779086
+        },
+        "Ex": {
+          "min": -0.9419654607772827,
+          "max": 1.2958729267120361,
+          "finite": 11880000,
+          "robust_abs": 0.3461434823274629
+        },
+        "Ey": {
+          "min": -1.6971499919891357,
+          "max": 1.8944213390350342,
+          "finite": 11820600,
+          "robust_abs": 0.3100433101952706
+        },
+        "Ez": {
+          "min": -1.607912540435791,
+          "max": 1.8623223304748535,
+          "finite": 11820600,
+          "robust_abs": 0.32318240204453935
+        },
+        "Emag": {
+          "min": 6.93268304985395e-08,
+          "max": 1.9511722326278687,
+          "finite": 11761497,
+          "robust_abs": 0.5429051732421479
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 2.404207944869995,
+        "Bmag_max_xyz": [
+          300,
+          384,
+          380
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 1.9511722326278687,
+        "Emag_max_xyz": [
+          432,
+          392,
+          392
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 4,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "5": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.5412865877151489,
+          "max": 0.7134969234466553,
+          "finite": 11761497,
+          "robust_abs": 0.13482986760140236
+        },
+        "By": {
+          "min": -2.652897596359253,
+          "max": 3.902522563934326,
+          "finite": 11820600,
+          "robust_abs": 0.7270667994618707
+        },
+        "Bz": {
+          "min": -3.2393436431884766,
+          "max": 2.763847827911377,
+          "finite": 11820600,
+          "robust_abs": 0.73650839728117
+        },
+        "Bmag": {
+          "min": 2.0673093104051077e-07,
+          "max": 4.092297554016113,
+          "finite": 11761497,
+          "robust_abs": 1.0113915698528966
+        },
+        "Ex": {
+          "min": -1.4301475286483765,
+          "max": 1.5679783821105957,
+          "finite": 11880000,
+          "robust_abs": 0.5122637832164779
+        },
+        "Ey": {
+          "min": -2.2422943115234375,
+          "max": 2.2003488540649414,
+          "finite": 11820600,
+          "robust_abs": 0.5417291386127726
+        },
+        "Ez": {
+          "min": -2.8097681999206543,
+          "max": 2.1625993251800537,
+          "finite": 11820600,
+          "robust_abs": 0.5324377526640943
+        },
+        "Emag": {
+          "min": 1.4796104608194582e-07,
+          "max": 2.9084370136260986,
+          "finite": 11761497,
+          "robust_abs": 0.8469111669063616
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.092297554016113,
+        "Bmag_max_xyz": [
+          484,
+          388,
+          392
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 2.9084370136260986,
+        "Emag_max_xyz": [
+          484,
+          388,
+          392
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 14,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "6": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -1.0471696853637695,
+          "max": 0.8760290145874023,
+          "finite": 11761497,
+          "robust_abs": 0.18834483957290898
+        },
+        "By": {
+          "min": -3.1421046257019043,
+          "max": 2.62565016746521,
+          "finite": 11820600,
+          "robust_abs": 0.9908799386024748
+        },
+        "Bz": {
+          "min": -2.765371084213257,
+          "max": 3.12579607963562,
+          "finite": 11820600,
+          "robust_abs": 0.9964141965509055
+        },
+        "Bmag": {
+          "min": 3.9574973698108806e-07,
+          "max": 3.408320188522339,
+          "finite": 11761497,
+          "robust_abs": 1.3512485493422006
+        },
+        "Ex": {
+          "min": -1.6617686748504639,
+          "max": 1.4425833225250244,
+          "finite": 11880000,
+          "robust_abs": 0.5643237805366731
+        },
+        "Ey": {
+          "min": -2.363889217376709,
+          "max": 2.704807758331299,
+          "finite": 11820600,
+          "robust_abs": 0.6929212622046812
+        },
+        "Ez": {
+          "min": -2.2678184509277344,
+          "max": 2.7167019844055176,
+          "finite": 11820600,
+          "robust_abs": 0.6950773471594083
+        },
+        "Emag": {
+          "min": 1.217424596688943e-07,
+          "max": 2.8919498920440674,
+          "finite": 11761497,
+          "robust_abs": 1.0603916835785006
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 3.408320188522339,
+        "Bmag_max_xyz": [
+          524,
+          376,
+          380
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 2.8919498920440674,
+        "Emag_max_xyz": [
+          520,
+          380,
+          376
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 25,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "7": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -0.8316474556922913,
+          "max": 0.705400288105011,
+          "finite": 11761497,
+          "robust_abs": 0.20537542088329902
+        },
+        "By": {
+          "min": -3.3781399726867676,
+          "max": 3.2542285919189453,
+          "finite": 11820600,
+          "robust_abs": 1.21290452647212
+        },
+        "Bz": {
+          "min": -3.72812557220459,
+          "max": 2.8501675128936768,
+          "finite": 11820600,
+          "robust_abs": 1.2113521538972916
+        },
+        "Bmag": {
+          "min": 3.652503721696121e-07,
+          "max": 3.7735378742218018,
+          "finite": 11761497,
+          "robust_abs": 1.6022905379534407
+        },
+        "Ex": {
+          "min": -1.61582612991333,
+          "max": 2.2937889099121094,
+          "finite": 11880000,
+          "robust_abs": 0.5393405377864995
+        },
+        "Ey": {
+          "min": -3.395256519317627,
+          "max": 2.5798158645629883,
+          "finite": 11820600,
+          "robust_abs": 0.9086022102833197
+        },
+        "Ez": {
+          "min": -2.934081554412842,
+          "max": 2.758274793624878,
+          "finite": 11820600,
+          "robust_abs": 0.9055157582760573
+        },
+        "Emag": {
+          "min": 3.937502413009497e-08,
+          "max": 3.4792542457580566,
+          "finite": 11761497,
+          "robust_abs": 1.292693576455124
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 3.7735378742218018,
+        "Bmag_max_xyz": [
+          428,
+          436,
+          408
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 3.4792542457580566,
+        "Emag_max_xyz": [
+          428,
+          436,
+          408
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 8
+        }
+      },
+      "fieldline_count": 36,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "8": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -1.0598196983337402,
+          "max": 1.16800856590271,
+          "finite": 11761497,
+          "robust_abs": 0.22471881559491255
+        },
+        "By": {
+          "min": -3.801459789276123,
+          "max": 3.9171552658081055,
+          "finite": 11820600,
+          "robust_abs": 1.4573228095769921
+        },
+        "Bz": {
+          "min": -3.8083019256591797,
+          "max": 3.9782369136810303,
+          "finite": 11820600,
+          "robust_abs": 1.427068148970614
+        },
+        "Bmag": {
+          "min": 2.41262341660331e-07,
+          "max": 4.068131923675537,
+          "finite": 11761497,
+          "robust_abs": 1.8508524997234432
+        },
+        "Ex": {
+          "min": -2.074467182159424,
+          "max": 1.9379291534423828,
+          "finite": 11880000,
+          "robust_abs": 0.6104436993598968
+        },
+        "Ey": {
+          "min": -3.5551652908325195,
+          "max": 3.895918846130371,
+          "finite": 11820600,
+          "robust_abs": 1.1106466629505718
+        },
+        "Ez": {
+          "min": -3.632399082183838,
+          "max": 3.7319769859313965,
+          "finite": 11820600,
+          "robust_abs": 1.0901923121213977
+        },
+        "Emag": {
+          "min": 1.5167933042903314e-07,
+          "max": 3.926954984664917,
+          "finite": 11761497,
+          "robust_abs": 1.53582384717477
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.068131923675537,
+        "Bmag_max_xyz": [
+          596,
+          360,
+          408
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 3.926954984664917,
+        "Emag_max_xyz": [
+          408,
+          380,
+          384
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 59,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "9": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -1.3304909467697144,
+          "max": 1.1498355865478516,
+          "finite": 11761497,
+          "robust_abs": 0.22901225194336128
+        },
+        "By": {
+          "min": -4.206051349639893,
+          "max": 4.159515380859375,
+          "finite": 11820600,
+          "robust_abs": 1.6655453057290266
+        },
+        "Bz": {
+          "min": -4.062603950500488,
+          "max": 3.8041393756866455,
+          "finite": 11820600,
+          "robust_abs": 1.6556984477043355
+        },
+        "Bmag": {
+          "min": 5.662655553351215e-07,
+          "max": 4.651035785675049,
+          "finite": 11761497,
+          "robust_abs": 2.0916727406978635
+        },
+        "Ex": {
+          "min": -2.236886978149414,
+          "max": 2.3754653930664062,
+          "finite": 11880000,
+          "robust_abs": 0.6209857565165144
+        },
+        "Ey": {
+          "min": -3.7734594345092773,
+          "max": 3.7871932983398438,
+          "finite": 11820600,
+          "robust_abs": 1.3553830223084433
+        },
+        "Ez": {
+          "min": -3.579737901687622,
+          "max": 3.7443461418151855,
+          "finite": 11820600,
+          "robust_abs": 1.3328371447326308
+        },
+        "Emag": {
+          "min": 5.533793512313423e-08,
+          "max": 4.847243785858154,
+          "finite": 11761497,
+          "robust_abs": 1.8503647859097094
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 4.651035785675049,
+        "Bmag_max_xyz": [
+          576,
+          400,
+          400
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 4.847243785858154,
+        "Emag_max_xyz": [
+          576,
+          400,
+          400
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 79,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    },
+    "10": {
+      "bounds_inclusive": [
+        [
+          100,
+          1284
+        ],
+        [
+          0,
+          796
+        ],
+        [
+          0,
+          796
+        ]
+      ],
+      "sample_shape_xyz": [
+        297,
+        200,
+        200
+      ],
+      "Bpeak_reference_xyz": null,
+      "head_x": null,
+      "sample_stats": {
+        "Bx": {
+          "min": -1.177899718284607,
+          "max": 1.049353003501892,
+          "finite": 11761497,
+          "robust_abs": 0.2328994321227113
+        },
+        "By": {
+          "min": -5.061960220336914,
+          "max": 3.8355727195739746,
+          "finite": 11820600,
+          "robust_abs": 1.6944964784383856
+        },
+        "Bz": {
+          "min": -4.641531944274902,
+          "max": 4.656282424926758,
+          "finite": 11820600,
+          "robust_abs": 1.6883560909033692
+        },
+        "Bmag": {
+          "min": 6.661850306954875e-07,
+          "max": 5.101899147033691,
+          "finite": 11761497,
+          "robust_abs": 2.1620406861305623
+        },
+        "Ex": {
+          "min": -1.6664220094680786,
+          "max": 1.7887005805969238,
+          "finite": 11880000,
+          "robust_abs": 0.5356288993358614
+        },
+        "Ey": {
+          "min": -4.551672458648682,
+          "max": 4.270938873291016,
+          "finite": 11820600,
+          "robust_abs": 1.413015082120919
+        },
+        "Ez": {
+          "min": -3.6858224868774414,
+          "max": 4.687722206115723,
+          "finite": 11820600,
+          "robust_abs": 1.4022980315685507
+        },
+        "Emag": {
+          "min": 1.3692603317849716e-07,
+          "max": 4.956505298614502,
+          "finite": 11761497,
+          "robust_abs": 1.9048338351249832
+        }
+      },
+      "color_specs": {
+        "Bx": {
+          "lo": -0.2328994321227113,
+          "hi": 0.2328994321227113,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.2328994321227113,
+          "width": 0.0011644971606135565,
+          "contrast": "asinh"
+        },
+        "By": {
+          "lo": -1.6944964784383856,
+          "hi": 1.6944964784383856,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6944964784383856,
+          "width": 0.008472482392191928,
+          "contrast": "asinh"
+        },
+        "Bz": {
+          "lo": -1.6883560909033692,
+          "hi": 1.6883560909033692,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.6883560909033692,
+          "width": 0.008441780454516847,
+          "contrast": "asinh"
+        },
+        "Bmag": {
+          "lo": 0.0,
+          "hi": 2.1620406861305623,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 2.1620406861305623,
+          "width": 0.010810203430652811,
+          "contrast": "asinh"
+        },
+        "Ex": {
+          "lo": -0.6209857565165144,
+          "hi": 0.6209857565165144,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 0.6209857565165144,
+          "width": 0.0031049287825825724,
+          "contrast": "asinh"
+        },
+        "Ey": {
+          "lo": -1.413015082120919,
+          "hi": 1.413015082120919,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.413015082120919,
+          "width": 0.007065075410604596,
+          "contrast": "asinh"
+        },
+        "Ez": {
+          "lo": -1.4022980315685507,
+          "hi": 1.4022980315685507,
+          "center": 0.0,
+          "kind": "centered",
+          "contour_cap": 1.4022980315685507,
+          "width": 0.007011490157842754,
+          "contrast": "asinh"
+        },
+        "Emag": {
+          "lo": 0.0,
+          "hi": 1.9048338351249832,
+          "center": null,
+          "kind": "positive",
+          "contour_cap": 1.9048338351249832,
+          "width": 0.009524169175624916,
+          "contrast": "asinh"
+        }
+      },
+      "sampled_Bmag_maximum": {
+        "Bmag_max": 5.101899147033691,
+        "Bmag_max_xyz": [
+          652,
+          396,
+          368
+        ]
+      },
+      "sampled_Emag_maximum": {
+        "Emag_max": 4.956505298614502,
+        "Emag_max_xyz": [
+          652,
+          396,
+          368
+        ]
+      },
+      "glyph_counts": {
+        "B": 8748,
+        "E": 8748
+      },
+      "overlay_count": 1936,
+      "overlay_native_stride": 76,
+      "contours": {
+        "Ex": {
+          "requested_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "rendered_levels": [
+            -0.46573931738738583,
+            -0.1552464391291286,
+            -0.031049287825825722,
+            0.031049287825825722,
+            0.1552464391291286,
+            0.46573931738738583
+          ],
+          "native_display_stride": 16
+        }
+      },
+      "fieldline_count": 112,
+      "verification": {
+        "B_E_record_layout": "validated",
+        "V4_overlap_test": "not available; no density or moment input read"
+      }
+    }
+  }
+}
