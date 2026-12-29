@@ -1,0 +1,230 @@
+{
+  "version": "V14.0",
+  "status": "complete",
+  "settings": {
+    "folder": "/scratch/09804/ramchandra58088/3DdatapaSr",
+    "out": "/scratch/09804/ramchandra58088/paSr_V14_screen_1285938",
+    "config": "paSr_config_provisional.json",
+    "mode": "scan",
+    "nst": [
+      5,
+      10
+    ],
+    "bounds": null,
+    "injector_x": 100,
+    "guard": 4,
+    "stride": 4,
+    "phase": [
+      0,
+      0,
+      0
+    ],
+    "slab_planes": 2,
+    "max_memory_gb": 24.0,
+    "mean": "annular",
+    "center": [
+      381.0,
+      381.0
+    ],
+    "radius": 150.0,
+    "annulus_width": 10.0,
+    "mean_scale": 40.0,
+    "skin_depth": 10.0,
+    "reference_B": 0.25,
+    "noise_rms": null,
+    "noise_multiplier": 3.0,
+    "extent_thresholds": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "tile_size": 128,
+    "spectrum_threshold": 0.25,
+    "spectrum_jet_fraction": 0.25,
+    "fit_k": null,
+    "no_spectra": false,
+    "lags": [
+      4,
+      8,
+      12,
+      16,
+      24,
+      32,
+      48,
+      64,
+      96,
+      128
+    ],
+    "pdf_lags": [
+      12,
+      32,
+      64
+    ],
+    "pvi_lag": 12,
+    "pvi_thresholds": [
+      2.0,
+      3.0,
+      4.0,
+      6.0
+    ],
+    "pair_step": 2,
+    "pair_slab": 4,
+    "density": true,
+    "jet_fraction": 0.1,
+    "jet_density_min": 0.1,
+    "electric": true,
+    "work": false,
+    "calibration": null,
+    "particle_energy_csv": null,
+    "no_plots": false,
+    "analysis_bounds": [
+      [
+        100,
+        1281
+      ],
+      [
+        4,
+        793
+      ],
+      [
+        4,
+        793
+      ]
+    ]
+  },
+  "config": {
+    "stored_shape": [
+      1285,
+      797,
+      797
+    ],
+    "marker_bytes": 4,
+    "endian": "<",
+    "field_centering": "yee_backward",
+    "moment_kind": "number_flux",
+    "moment_center_axes": [
+      [],
+      [],
+      []
+    ],
+    "B_scale": 1.0,
+    "E_scale": 1.0,
+    "populations": {
+      "ea": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "ej": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": -1.0
+      },
+      "pa": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      },
+      "pj": {
+        "density_scale": 1.0,
+        "moment_scale": 1.0,
+        "charge": 1.0
+      }
+    },
+    "units": {
+      "B": "code units",
+      "E": "code units",
+      "density": "code units",
+      "J": "provisional code units"
+    },
+    "snapshots": [
+      {
+        "suffix": "001",
+        "time": 100
+      },
+      {
+        "suffix": "002",
+        "time": 200
+      },
+      {
+        "suffix": "003",
+        "time": 300
+      },
+      {
+        "suffix": "004",
+        "time": 400
+      },
+      {
+        "suffix": "005",
+        "time": 500
+      },
+      {
+        "suffix": "006",
+        "time": 600
+      },
+      {
+        "suffix": "007",
+        "time": 700
+      },
+      {
+        "suffix": "008",
+        "time": 800
+      },
+      {
+        "suffix": "009",
+        "time": 900
+      },
+      {
+        "suffix": "010",
+        "time": 1000
+      }
+    ]
+  },
+  "config_sha256": "d838942210c240722112ac9947bfbb5475e15abf80b4b088861d3628d807e582",
+  "bounds_half_open": [
+    [
+      100,
+      1281
+    ],
+    [
+      4,
+      793
+    ],
+    [
+      4,
+      793
+    ]
+  ],
+  "sampled_axes": [
+    [
+      100,
+      1280,
+      296
+    ],
+    [
+      4,
+      792,
+      198
+    ],
+    [
+      4,
+      792,
+      198
+    ]
+  ],
+  "calibration": null,
+  "completed_nst": [
+    5,
+    10
+  ],
+  "warnings": [
+    "Field centering and guard conventions require code verification.",
+    "Stride >1 is an unfiltered retained lattice; aliased spectra are screening only.",
+    "Annular residual includes coherent non-toroidal distortions and all field outside its projection radius.",
+    "Gaussian residual is not orthogonal; its squared-field ratio is not a true energy partition.",
+    "Fluctuation-rich tiles and PVI anchors are not by themselves turbulent or reconnection volumes.",
+    "PVI uses max of three directional increments, same anchor and normalization per ROI/population/snapshot.",
+    "Budget uses native cell-centered one-sided face estimates and trapezoidal time integration; review residuals.",
+    "No kinetic energy is inferred from density and first moments; external particle CSV must match fixed ROI, units and times."
+  ]
+}
