@@ -1,0 +1,4 @@
+nst,threshold_fraction_of_reference,cutoff_code,noise_calibrated,active_tiles,total_tiles,sample_volume_fraction,residual_energy_fraction,jet_sample_fraction_in_active_tiles,jet_residual_fraction_in_active_tiles,x_min,x_max_exclusive,axial_span_Delta,occupied_axial_length_Delta,max_tile_corner_radius_Delta
+5,0.1,0.025,False,30,90,0.3679539943276207,0.9984226353250802,0.9924236027419342,0.999584308466544,100,612,512,512,257.38686835190333
+5,0.25,0.0625,False,17,90,0.21472795099168726,0.9790324628244614,0.7286198982137512,0.9874401732530117,228,612,384,384,255.97265478953022
+5,0.5,0.125,False,12,90,0.15415294536173657,0.9250596237897192,0.6540726013832491,0.9398978288586259,228,612,384,384,196.84765683136794
